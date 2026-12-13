@@ -1,0 +1,2525 @@
+{
+  "sources": [],
+  "entities": [],
+  "operations": [
+    {
+      "id": "NOM_OP_TR_MACHINE_041",
+      "machine_id": "TR_MACHINE_041",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 96 кВт; удельный расход 226 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 96,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 25.82857142857143,
+      "fuel_l_h_max": 25.82857142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_134"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 96,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_134",
+          "source_ids": [
+            "TR_MTZ_134"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 226,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_134",
+          "source_ids": [
+            "TR_MTZ_134"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 96,
+        "specific_fuel_consumption_g_kwh": 226,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 21.696,
+        "unrounded_fuel_l_h": 25.82857142857143,
+        "display_fuel_l_h": 25.8,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_044",
+      "machine_id": "TR_MACHINE_044",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 100 кВт; удельный расход 249 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 100,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.642857142857142,
+      "fuel_l_h_max": 29.642857142857142,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_136"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 100,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_136",
+          "source_ids": [
+            "TR_MTZ_136"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 249,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_136",
+          "source_ids": [
+            "TR_MTZ_136"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 100,
+        "specific_fuel_consumption_g_kwh": 249,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 24.9,
+        "unrounded_fuel_l_h": 29.642857142857142,
+        "display_fuel_l_h": 29.6,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_046",
+      "machine_id": "TR_MACHINE_046",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 104.6 кВт; удельный расход 267 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 104.6,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 33.24785714285714,
+      "fuel_l_h_max": 33.24785714285714,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_137"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 104.6,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_137",
+          "source_ids": [
+            "TR_MTZ_137"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 267,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_137",
+          "source_ids": [
+            "TR_MTZ_137"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 104.6,
+        "specific_fuel_consumption_g_kwh": 267,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 27.928199999999997,
+        "unrounded_fuel_l_h": 33.24785714285714,
+        "display_fuel_l_h": 33.2,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_045",
+      "machine_id": "TR_MACHINE_045",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 100 кВт; удельный расход 250 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 100,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.761904761904763,
+      "fuel_l_h_max": 29.761904761904763,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_137"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 100,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_137",
+          "source_ids": [
+            "TR_MTZ_137"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 250,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_137",
+          "source_ids": [
+            "TR_MTZ_137"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 100,
+        "specific_fuel_consumption_g_kwh": 250,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 25.0,
+        "unrounded_fuel_l_h": 29.761904761904763,
+        "display_fuel_l_h": 29.8,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_042",
+      "machine_id": "TR_MACHINE_042",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 96 кВт; удельный расход 226 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 96,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 25.82857142857143,
+      "fuel_l_h_max": 25.82857142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_134"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 96,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_134",
+          "source_ids": [
+            "TR_MTZ_134"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 226,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_134",
+          "source_ids": [
+            "TR_MTZ_134"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 96,
+        "specific_fuel_consumption_g_kwh": 226,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 21.696,
+        "unrounded_fuel_l_h": 25.82857142857143,
+        "display_fuel_l_h": 25.8,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_043",
+      "machine_id": "TR_MACHINE_043",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 96 кВт; удельный расход 226 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 96,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 25.82857142857143,
+      "fuel_l_h_max": 25.82857142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_135"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 96,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_135",
+          "source_ids": [
+            "TR_MTZ_135"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 226,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_135",
+          "source_ids": [
+            "TR_MTZ_135"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 96,
+        "specific_fuel_consumption_g_kwh": 226,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 21.696,
+        "unrounded_fuel_l_h": 25.82857142857143,
+        "display_fuel_l_h": 25.8,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_047",
+      "machine_id": "TR_MACHINE_047",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 100 кВт; удельный расход 249 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 100,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.642857142857142,
+      "fuel_l_h_max": 29.642857142857142,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_138"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 100,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_138",
+          "source_ids": [
+            "TR_MTZ_138"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 249,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_138",
+          "source_ids": [
+            "TR_MTZ_138"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 100,
+        "specific_fuel_consumption_g_kwh": 249,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 24.9,
+        "unrounded_fuel_l_h": 29.642857142857142,
+        "display_fuel_l_h": 29.6,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_048",
+      "machine_id": "TR_MACHINE_048",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 104.6 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 104.6,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 27.395238095238096,
+      "fuel_l_h_max": 27.395238095238096,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_139"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 104.6,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_139",
+          "source_ids": [
+            "TR_MTZ_139"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_139",
+          "source_ids": [
+            "TR_MTZ_139"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 104.6,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 23.012,
+        "unrounded_fuel_l_h": 27.395238095238096,
+        "display_fuel_l_h": 27.4,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_050",
+      "machine_id": "TR_MACHINE_050",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 114 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 114,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.857142857142858,
+      "fuel_l_h_max": 29.857142857142858,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_142"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 114,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_142",
+          "source_ids": [
+            "TR_MTZ_142"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_142",
+          "source_ids": [
+            "TR_MTZ_142"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 114,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 25.08,
+        "unrounded_fuel_l_h": 29.857142857142858,
+        "display_fuel_l_h": 29.9,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_052",
+      "machine_id": "TR_MACHINE_052",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 116 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 116,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 30.38095238095238,
+      "fuel_l_h_max": 30.38095238095238,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_143"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 116,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_143",
+          "source_ids": [
+            "TR_MTZ_143"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_143",
+          "source_ids": [
+            "TR_MTZ_143"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 116,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 25.52,
+        "unrounded_fuel_l_h": 30.38095238095238,
+        "display_fuel_l_h": 30.4,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_055",
+      "machine_id": "TR_MACHINE_055",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 118 кВт; удельный расход 270 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 118,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 37.92857142857143,
+      "fuel_l_h_max": 37.92857142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_144"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 118,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_144",
+          "source_ids": [
+            "TR_MTZ_144"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 270,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_144",
+          "source_ids": [
+            "TR_MTZ_144"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 118,
+        "specific_fuel_consumption_g_kwh": 270,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 31.86,
+        "unrounded_fuel_l_h": 37.92857142857143,
+        "display_fuel_l_h": 37.9,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_054",
+      "machine_id": "TR_MACHINE_054",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 116 кВт; удельный расход 249 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 116,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 34.385714285714286,
+      "fuel_l_h_max": 34.385714285714286,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_144"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 116,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_144",
+          "source_ids": [
+            "TR_MTZ_144"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 249,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_144",
+          "source_ids": [
+            "TR_MTZ_144"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 116,
+        "specific_fuel_consumption_g_kwh": 249,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 28.884,
+        "unrounded_fuel_l_h": 34.385714285714286,
+        "display_fuel_l_h": 34.4,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_051",
+      "machine_id": "TR_MACHINE_051",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 114 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 114,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.857142857142858,
+      "fuel_l_h_max": 29.857142857142858,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_142"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 114,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_142",
+          "source_ids": [
+            "TR_MTZ_142"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_142",
+          "source_ids": [
+            "TR_MTZ_142"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 114,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 25.08,
+        "unrounded_fuel_l_h": 29.857142857142858,
+        "display_fuel_l_h": 29.9,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_053",
+      "machine_id": "TR_MACHINE_053",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 116 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 116,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 30.38095238095238,
+      "fuel_l_h_max": 30.38095238095238,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_143"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 116,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_143",
+          "source_ids": [
+            "TR_MTZ_143"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_143",
+          "source_ids": [
+            "TR_MTZ_143"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 116,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 25.52,
+        "unrounded_fuel_l_h": 30.38095238095238,
+        "display_fuel_l_h": 30.4,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_056",
+      "machine_id": "TR_MACHINE_056",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 114 кВт; удельный расход 217 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 114,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 29.45,
+      "fuel_l_h_max": 29.45,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_145"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 114,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_145",
+          "source_ids": [
+            "TR_MTZ_145"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 217,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_145",
+          "source_ids": [
+            "TR_MTZ_145"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 114,
+        "specific_fuel_consumption_g_kwh": 217,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 24.738,
+        "unrounded_fuel_l_h": 29.45,
+        "display_fuel_l_h": 29.4,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_057",
+      "machine_id": "TR_MACHINE_057",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 156 кВт; удельный расход 249 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 156,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 46.24285714285714,
+      "fuel_l_h_max": 46.24285714285714,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_146"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 156,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_146",
+          "source_ids": [
+            "TR_MTZ_146"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 249,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_146",
+          "source_ids": [
+            "TR_MTZ_146"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 156,
+        "specific_fuel_consumption_g_kwh": 249,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 38.844,
+        "unrounded_fuel_l_h": 46.24285714285714,
+        "display_fuel_l_h": 46.2,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_058",
+      "machine_id": "TR_MACHINE_058",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 156 кВт; удельный расход 249 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 156,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 46.24285714285714,
+      "fuel_l_h_max": 46.24285714285714,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_147"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 156,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_147",
+          "source_ids": [
+            "TR_MTZ_147"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 249,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_147",
+          "source_ids": [
+            "TR_MTZ_147"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 156,
+        "specific_fuel_consumption_g_kwh": 249,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 38.844,
+        "unrounded_fuel_l_h": 46.24285714285714,
+        "display_fuel_l_h": 46.2,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_006",
+      "machine_id": "TR_MACHINE_006",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 36.6 кВт; удельный расход 329 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 36.6,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 3000,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 14.334999999999999,
+      "fuel_l_h_max": 14.334999999999999,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_107"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 36.6,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_107",
+          "source_ids": [
+            "TR_MTZ_107"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 329,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_107",
+          "source_ids": [
+            "TR_MTZ_107"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 36.6,
+        "specific_fuel_consumption_g_kwh": 329,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 12.0414,
+        "unrounded_fuel_l_h": 14.334999999999999,
+        "display_fuel_l_h": 14.3,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_008",
+      "machine_id": "TR_MACHINE_008",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 42 кВт; удельный расход 226 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 42,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 1700,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 11.3,
+      "fuel_l_h_max": 11.3,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_110"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 42,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 226,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 42,
+        "specific_fuel_consumption_g_kwh": 226,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 9.492,
+        "unrounded_fuel_l_h": 11.3,
+        "display_fuel_l_h": 11.3,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_009",
+      "machine_id": "TR_MACHINE_009",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 42 кВт; удельный расход 226 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 42,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 1700,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 11.3,
+      "fuel_l_h_max": 11.3,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_110"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 42,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 226,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 42,
+        "specific_fuel_consumption_g_kwh": 226,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 9.492,
+        "unrounded_fuel_l_h": 11.3,
+        "display_fuel_l_h": 11.3,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_010",
+      "machine_id": "TR_MACHINE_010",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 46 кВт; удельный расход 229 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 46,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 1800,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 12.540476190476191,
+      "fuel_l_h_max": 12.540476190476191,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_110"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 46,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 229,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 46,
+        "specific_fuel_consumption_g_kwh": 229,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 10.534,
+        "unrounded_fuel_l_h": 12.540476190476191,
+        "display_fuel_l_h": 12.5,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_011",
+      "machine_id": "TR_MACHINE_011",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 46 кВт; удельный расход 229 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 46,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 1800,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 12.540476190476191,
+      "fuel_l_h_max": 12.540476190476191,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_110"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 46,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 229,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_110",
+          "source_ids": [
+            "TR_MTZ_110"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 46,
+        "specific_fuel_consumption_g_kwh": 229,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 10.534,
+        "unrounded_fuel_l_h": 12.540476190476191,
+        "display_fuel_l_h": 12.5,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_TR_MACHINE_027",
+      "machine_id": "TR_MACHINE_027",
+      "equipment_id": null,
+      "name": "Номинальная мощность ДВС — расчёт по паспорту",
+      "mode": "Номинальная мощность ДВС по каталогу: 70 кВт; удельный расход 220 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 70,
+      "power_basis": "Номинальная мощность ДВС по каталогу",
+      "engine_rpm": 1800,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 18.333333333333332,
+      "fuel_l_h_max": 18.333333333333332,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_nominal_point",
+      "fuel_quality_warning": "Ориентировочно — расчёт при номинальной мощности",
+      "confidence": "medium",
+      "fuel_relation": "eq",
+      "fuel_value_type": "calculated_point",
+      "source_ids": [
+        "TR_MTZ_122"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 70,
+          "unit": "kW",
+          "basis": "Номинальная мощность ДВС по каталогу",
+          "source_id": "TR_MTZ_122",
+          "source_ids": [
+            "TR_MTZ_122"
+          ],
+          "source_field": "power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 220,
+          "unit": "g/(kW*h)",
+          "basis": "При номинальной мощности; не минимальный удельный расход",
+          "relation": "eq",
+          "source_id": "TR_MTZ_122",
+          "source_ids": [
+            "TR_MTZ_122"
+          ],
+          "source_field": "specific_fuel_consumption_g_kwh"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 70,
+        "specific_fuel_consumption_g_kwh": 220,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 15.4,
+        "unrounded_fuel_l_h": 18.333333333333332,
+        "display_fuel_l_h": 18.3,
+        "display_decimals": 1,
+        "result_relation": "eq"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. Источник — архивный заводской каталог; применимость к конкретному году и комплектации требует проверки. min=max — одна расчётная точка, не диапазон."
+    },
+    {
+      "id": "NOM_OP_SP-M-T11-2",
+      "machine_id": "SP-M-T11-2",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 131.5 кВт; удельный расход ≤ 223 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 131.5,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 34.91011904761905,
+      "fuel_l_h_max": 34.91011904761905,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 131.5,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 223,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 131.5,
+        "specific_fuel_consumption_g_kwh": 223,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 29.3245,
+        "unrounded_fuel_l_h": 34.91011904761905,
+        "display_fuel_l_h": 34.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T11-0",
+      "machine_id": "SP-M-T11-0",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 141.5 кВт; удельный расход ≤ 215 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 141.5,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 36.217261904761905,
+      "fuel_l_h_max": 36.217261904761905,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 141.5,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 215,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 141.5,
+        "specific_fuel_consumption_g_kwh": 215,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 30.4225,
+        "unrounded_fuel_l_h": 36.217261904761905,
+        "display_fuel_l_h": 36.2,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T11-1",
+      "machine_id": "SP-M-T11-1",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 144 кВт; удельный расход ≤ 207.6 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 144,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 35.58857142857143,
+      "fuel_l_h_max": 35.58857142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 144,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 207.6,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T11",
+          "source_ids": [
+            "SP-S-T11"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 144,
+        "specific_fuel_consumption_g_kwh": 207.6,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 29.894399999999997,
+        "unrounded_fuel_l_h": 35.58857142857143,
+        "display_fuel_l_h": 35.6,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T15-0",
+      "machine_id": "SP-M-T15-0",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 171 кВт; удельный расход ≤ 215 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 171,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 43.767857142857146,
+      "fuel_l_h_max": 43.767857142857146,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T15"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 171,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T15",
+          "source_ids": [
+            "SP-S-T15"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 215,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T15",
+          "source_ids": [
+            "SP-S-T15"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 171,
+        "specific_fuel_consumption_g_kwh": 215,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 36.765,
+        "unrounded_fuel_l_h": 43.767857142857146,
+        "display_fuel_l_h": 43.8,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T15-1",
+      "machine_id": "SP-M-T15-1",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 171 кВт; удельный расход ≤ 215 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 171,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 43.767857142857146,
+      "fuel_l_h_max": 43.767857142857146,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T15"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 171,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T15",
+          "source_ids": [
+            "SP-S-T15"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 215,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T15",
+          "source_ids": [
+            "SP-S-T15"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 171,
+        "specific_fuel_consumption_g_kwh": 215,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 36.765,
+        "unrounded_fuel_l_h": 43.767857142857146,
+        "display_fuel_l_h": 43.8,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T25-1",
+      "machine_id": "SP-M-T25-1",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 317 кВт; удельный расход ≤ 214.4 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 317,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 80.91047619047619,
+      "fuel_l_h_max": 80.91047619047619,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 317,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 214.4,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 317,
+        "specific_fuel_consumption_g_kwh": 214.4,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 67.9648,
+        "unrounded_fuel_l_h": 80.91047619047619,
+        "display_fuel_l_h": 80.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически. Для номинальной мощности этой модели в исходной карточке есть расхождение, уже отражённое в каталоге; здесь использована согласованная эксплуатационная мощность 317 кВт, а не спорные 328/335 кВт."
+    },
+    {
+      "id": "NOM_OP_SP-M-T25-3",
+      "machine_id": "SP-M-T25-3",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 317 кВт; удельный расход ≤ 214.4 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 317,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 80.91047619047619,
+      "fuel_l_h_max": 80.91047619047619,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 317,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 214.4,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 317,
+        "specific_fuel_consumption_g_kwh": 214.4,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 67.9648,
+        "unrounded_fuel_l_h": 80.91047619047619,
+        "display_fuel_l_h": 80.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически. Для номинальной мощности этой модели в исходной карточке есть расхождение, уже отражённое в каталоге; здесь использована согласованная эксплуатационная мощность 317 кВт, а не спорные 328/335 кВт."
+    },
+    {
+      "id": "NOM_OP_SP-M-T25-0",
+      "machine_id": "SP-M-T25-0",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 298 кВт; удельный расход ≤ 236.5 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 298,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 83.90119047619048,
+      "fuel_l_h_max": 83.90119047619048,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 298,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 236.5,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 298,
+        "specific_fuel_consumption_g_kwh": 236.5,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 70.477,
+        "unrounded_fuel_l_h": 83.90119047619048,
+        "display_fuel_l_h": 83.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T25-2",
+      "machine_id": "SP-M-T25-2",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 298 кВт; удельный расход ≤ 236.5 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 298,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 83.90119047619048,
+      "fuel_l_h_max": 83.90119047619048,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 298,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 236.5,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T25",
+          "source_ids": [
+            "SP-S-T25"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 298,
+        "specific_fuel_consumption_g_kwh": 236.5,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 70.477,
+        "unrounded_fuel_l_h": 83.90119047619048,
+        "display_fuel_l_h": 83.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T30-1",
+      "machine_id": "SP-M-T30-1",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 323 кВт; удельный расход ≤ 210.8 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 323,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 81.05761904761906,
+      "fuel_l_h_max": 81.05761904761906,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T30"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 323,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T30",
+          "source_ids": [
+            "SP-S-T30"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 210.8,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T30",
+          "source_ids": [
+            "SP-S-T30"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 323,
+        "specific_fuel_consumption_g_kwh": 210.8,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 68.08840000000001,
+        "unrounded_fuel_l_h": 81.05761904761906,
+        "display_fuel_l_h": 81.1,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T30-0",
+      "machine_id": "SP-M-T30-0",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 327 кВт; удельный расход ≤ 224.6 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 327,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 87.43357142857143,
+      "fuel_l_h_max": 87.43357142857143,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T30"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 327,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T30",
+          "source_ids": [
+            "SP-S-T30"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 224.6,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T30",
+          "source_ids": [
+            "SP-S-T30"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 327,
+        "specific_fuel_consumption_g_kwh": 224.6,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 73.4442,
+        "unrounded_fuel_l_h": 87.43357142857143,
+        "display_fuel_l_h": 87.4,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T9-2",
+      "machine_id": "SP-M-T9-2",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 120 кВт; удельный расход ≤ 237 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 120,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 33.857142857142854,
+      "fuel_l_h_max": 33.857142857142854,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 120,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 237,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 120,
+        "specific_fuel_consumption_g_kwh": 237,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 28.44,
+        "unrounded_fuel_l_h": 33.857142857142854,
+        "display_fuel_l_h": 33.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T9-1",
+      "machine_id": "SP-M-T9-1",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 108 кВт; удельный расход ≤ 225 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 108,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 28.928571428571427,
+      "fuel_l_h_max": 28.928571428571427,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 108,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 225,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 108,
+        "specific_fuel_consumption_g_kwh": 225,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 24.3,
+        "unrounded_fuel_l_h": 28.928571428571427,
+        "display_fuel_l_h": 28.9,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    },
+    {
+      "id": "NOM_OP_SP-M-T9-0",
+      "machine_id": "SP-M-T9-0",
+      "equipment_id": null,
+      "name": "Эксплуатационная мощность ДВС — расчётный верхний предел",
+      "mode": "Эксплуатационная мощность ДВС по источнику: 110 кВт; удельный расход ≤ 238 г/(кВт·ч); принята плотность 0,84 кг/л.",
+      "power_kw": 110,
+      "power_basis": "Эксплуатационная мощность ДВС по источнику",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 31.166666666666668,
+      "fuel_l_h_max": 31.166666666666668,
+      "fuel_status": "calculated",
+      "fuel_time_basis": "Час непрерывной работы ДВС на указанной паспортной мощности",
+      "fuel_scope": "Дизельный двигатель на указанной мощности; конкретная технологическая операция не назначена",
+      "measurement_type": "calculated_passport_upper_limit",
+      "fuel_quality_warning": "Ориентировочно — расчётный предел при эксплуатационной мощности",
+      "confidence": "medium",
+      "fuel_relation": "le",
+      "fuel_value_type": "upper_bound",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 110,
+          "unit": "kW",
+          "basis": "Эксплуатационная мощность ДВС по источнику",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "operating_power_kw"
+        },
+        "specific_fuel_consumption": {
+          "value": 238,
+          "unit": "g/(kW*h)",
+          "basis": "При той же эксплуатационной мощности, не более",
+          "relation": "le",
+          "source_id": "SP-S-T9",
+          "source_ids": [
+            "SP-S-T9"
+          ],
+          "source_field": "bsfc_g_kwh_max"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "unit": "kg/L",
+          "origin": "Явно принятое расчётное допущение; фактическая плотность партии топлива не измерялась"
+        },
+        "power_and_bsfc_pairing": "Мощность и удельный расход одной модели/исполнения, с согласованной паспортной основой",
+        "applicability": "Только паспортный режим; нагрузочный цикл и состояние конкретной машины не учтены"
+      },
+      "calculation": {
+        "formula": "fuel_l_h=shaft_power_kw*specific_fuel_consumption_g_kwh/(1000*diesel_density_kg_l)",
+        "shaft_power_kw": 110,
+        "specific_fuel_consumption_g_kwh": 238,
+        "diesel_density_kg_l": 0.84,
+        "fuel_mass_kg_h": 26.18,
+        "unrounded_fuel_l_h": 31.166666666666668,
+        "display_fuel_l_h": 31.2,
+        "display_decimals": 1,
+        "result_relation": "le"
+      },
+      "notes": "Расчёт выполнен по опубликованной мощности и удельному расходу одной карточки/исполнения. Плотность 0,84 кг/л принята как допущение, а не измерена. Значение относится только к указанному паспортному режиму ДВС, не к расходу на пахоту, уборку снега, работу насоса или иной навесной агрегат. Не использовать как средний расход за смену. В источнике удельный расход указан «не более»: результат является расчётным верхним пределом при принятой плотности. min=max хранят один предел для совместимости схемы, а не диапазон и не измеренную точку. Обороты эксплуатационного режима явно не выделены; номинальные обороты не перенесены автоматически."
+    }
+  ],
+  "relationships": [],
+  "crawl_targets": [],
+  "issues": []
+}

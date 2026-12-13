@@ -1,0 +1,879 @@
+{
+  "sources": [
+    {
+      "id": "SCEN_METHOD_GRISSO_VT2010",
+      "title": "Predicting Tractor Diesel Fuel Consumption, Virginia Cooperative Extension 442-073, 2010",
+      "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/05fd465f-a5da-41ff-9742-df7d822208f5/content#page=4",
+      "publisher": "Virginia Tech / Virginia Cooperative Extension",
+      "document_date": "2010",
+      "accessed": "2026-12-13",
+      "source_kind": "research_method",
+      "locator": "PDF стр. 4, уравнения (2)–(3); стр. 1 — определение rated PTO power",
+      "notes": "Историческая обобщённая модель по испытаниям тракторов. Применение к конкретному трактору РФ не валидировано. Формула в PDF в gal/h и hp; метрическая форма с округлёнными коэффициентами дана в исходной работе Grisso et al. (2004).",
+      "web_refs": [
+        "turn259314961view0"
+      ]
+    },
+    {
+      "id": "SCEN_METHOD_GRISSO2004",
+      "title": "Grisso, Kocher, Vaughan (2004). Predicting Tractor Fuel Consumption. Applied Engineering in Agriculture 20(5):553–561",
+      "url": "https://digitalcommons.unl.edu/biosysengfacpub/164/",
+      "publisher": "University of Nebraska–Lincoln / ASAE",
+      "document_date": "2004",
+      "accessed": "2026-12-13",
+      "source_kind": "research_method",
+      "locator": "Библиографическая запись исходной работы; DOI 10.13031/2013.17455. Текст метода проверен по первичной университетской публикации 442-073.",
+      "notes": "Прямая загрузка PDF UNL через средство чтения не удалась. Библиографические сведения и аннотация доступны; математические определения сверены с официальным PDF Virginia Tech.",
+      "web_refs": [
+        "turn753461942view1",
+        "turn753461942view2"
+      ]
+    }
+  ],
+  "entities": [],
+  "operations": [
+    {
+      "id": "SCEN_OP_TR_MACHINE_018_40",
+      "machine_id": "TR_MACHINE_018",
+      "equipment_id": null,
+      "name": "Сценарий: 40% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.4; текущая эквивалентная нагрузка ВОМ 21.32 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 21.32,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 9.8,
+      "fuel_l_h_max": 9.8,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_115"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 53.3,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_115"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.4,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 53.3,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.4,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 53.3,
+        "X": 0.4,
+        "equivalent_pto_power_kw": 21.32,
+        "unrounded_fuel_l_h": 9.8072,
+        "display_fuel_l_h": 9.8,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_018_60",
+      "machine_id": "TR_MACHINE_018",
+      "equipment_id": null,
+      "name": "Сценарий: 60% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.6; текущая эквивалентная нагрузка ВОМ 31.98 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 31.98,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 12.2,
+      "fuel_l_h_max": 12.2,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_115"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 53.3,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_115"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.6,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 53.3,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.6,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 53.3,
+        "X": 0.6,
+        "equivalent_pto_power_kw": 31.979999999999997,
+        "unrounded_fuel_l_h": 12.1524,
+        "display_fuel_l_h": 12.2,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_018_80",
+      "machine_id": "TR_MACHINE_018",
+      "equipment_id": null,
+      "name": "Сценарий: 80% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.8; текущая эквивалентная нагрузка ВОМ 42.64 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 42.64,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 14.5,
+      "fuel_l_h_max": 14.5,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_115"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 53.3,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_115"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.8,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 53.3,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.8,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 53.3,
+        "X": 0.8,
+        "equivalent_pto_power_kw": 42.64,
+        "unrounded_fuel_l_h": 14.4976,
+        "display_fuel_l_h": 14.5,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_056_40",
+      "machine_id": "TR_MACHINE_056",
+      "equipment_id": null,
+      "name": "Сценарий: 40% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.4; текущая эквивалентная нагрузка ВОМ 40.00 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 40.0,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 18.4,
+      "fuel_l_h_max": 18.4,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_145"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 100,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_145"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.4,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 100,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.4,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 100,
+        "X": 0.4,
+        "equivalent_pto_power_kw": 40.0,
+        "unrounded_fuel_l_h": 18.4,
+        "display_fuel_l_h": 18.4,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_056_60",
+      "machine_id": "TR_MACHINE_056",
+      "equipment_id": null,
+      "name": "Сценарий: 60% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.6; текущая эквивалентная нагрузка ВОМ 60.00 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 60.0,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 22.8,
+      "fuel_l_h_max": 22.8,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_145"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 100,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_145"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.6,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 100,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.6,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 100,
+        "X": 0.6,
+        "equivalent_pto_power_kw": 60.0,
+        "unrounded_fuel_l_h": 22.8,
+        "display_fuel_l_h": 22.8,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_056_80",
+      "machine_id": "TR_MACHINE_056",
+      "equipment_id": null,
+      "name": "Сценарий: 80% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.8; текущая эквивалентная нагрузка ВОМ 80.00 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 80.0,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 27.2,
+      "fuel_l_h_max": 27.2,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_145"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 100,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_145"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.8,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 100,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.8,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 100,
+        "X": 0.8,
+        "equivalent_pto_power_kw": 80.0,
+        "unrounded_fuel_l_h": 27.200000000000003,
+        "display_fuel_l_h": 27.2,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_062_40",
+      "machine_id": "TR_MACHINE_062",
+      "equipment_id": null,
+      "name": "Сценарий: 40% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.4; текущая эквивалентная нагрузка ВОМ 74.40 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 74.4,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 34.2,
+      "fuel_l_h_max": 34.2,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 186,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.4,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 186,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.4,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 186,
+        "X": 0.4,
+        "equivalent_pto_power_kw": 74.4,
+        "unrounded_fuel_l_h": 34.224,
+        "display_fuel_l_h": 34.2,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_062_60",
+      "machine_id": "TR_MACHINE_062",
+      "equipment_id": null,
+      "name": "Сценарий: 60% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.6; текущая эквивалентная нагрузка ВОМ 111.60 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 111.6,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 42.4,
+      "fuel_l_h_max": 42.4,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 186,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.6,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 186,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.6,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 186,
+        "X": 0.6,
+        "equivalent_pto_power_kw": 111.6,
+        "unrounded_fuel_l_h": 42.408,
+        "display_fuel_l_h": 42.4,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_062_80",
+      "machine_id": "TR_MACHINE_062",
+      "equipment_id": null,
+      "name": "Сценарий: 80% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.8; текущая эквивалентная нагрузка ВОМ 148.80 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 148.8,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 50.6,
+      "fuel_l_h_max": 50.6,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 186,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.8,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 186,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.8,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 186,
+        "X": 0.8,
+        "equivalent_pto_power_kw": 148.8,
+        "unrounded_fuel_l_h": 50.592000000000006,
+        "display_fuel_l_h": 50.6,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_063_40",
+      "machine_id": "TR_MACHINE_063",
+      "equipment_id": null,
+      "name": "Сценарий: 40% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.4; текущая эквивалентная нагрузка ВОМ 72.88 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 72.88,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 33.5,
+      "fuel_l_h_max": 33.5,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 182.2,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.4,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 182.2,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.4,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 182.2,
+        "X": 0.4,
+        "equivalent_pto_power_kw": 72.88,
+        "unrounded_fuel_l_h": 33.5248,
+        "display_fuel_l_h": 33.5,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_063_60",
+      "machine_id": "TR_MACHINE_063",
+      "equipment_id": null,
+      "name": "Сценарий: 60% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.6; текущая эквивалентная нагрузка ВОМ 109.32 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 109.32,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 41.5,
+      "fuel_l_h_max": 41.5,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 182.2,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.6,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 182.2,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.6,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 182.2,
+        "X": 0.6,
+        "equivalent_pto_power_kw": 109.32,
+        "unrounded_fuel_l_h": 41.541599999999995,
+        "display_fuel_l_h": 41.5,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    },
+    {
+      "id": "SCEN_OP_TR_MACHINE_063_80",
+      "machine_id": "TR_MACHINE_063",
+      "equipment_id": null,
+      "name": "Сценарий: 80% условной номинальной мощности ВОМ",
+      "mode": "Полная подача топлива / full throttle; X=0.8; текущая эквивалентная нагрузка ВОМ 145.76 кВт. Конкретная рабочая операция не задана.",
+      "power_kw": 145.76,
+      "power_basis": "scenario_equivalent_pto_load",
+      "power_value_type": "scenario_assumption",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 49.6,
+      "fuel_l_h_max": 49.6,
+      "fuel_status": "estimated",
+      "fuel_time_basis": "Час непрерывного модельного режима; не средний час смены",
+      "fuel_scope": "Расход всего дизельного двигателя в условном режиме эквивалентной нагрузки ВОМ",
+      "measurement_type": "scenario_estimate",
+      "fuel_quality_warning": "Неточно — модельная оценка",
+      "confidence": "low",
+      "source_ids": [
+        "SCEN_METHOD_GRISSO_VT2010",
+        "SCEN_METHOD_GRISSO2004",
+        "TR_MTZ_150"
+      ],
+      "raw_inputs": {
+        "published_pto_max_kw": {
+          "value": 182.2,
+          "unit": "kW",
+          "source_ids": [
+            "TR_MTZ_150"
+          ],
+          "source_label": "Max power / max power, kW"
+        },
+        "chosen_equivalent_load_fraction": {
+          "value": 0.8,
+          "unit": "fraction",
+          "origin": "Заданный сценарий, а не измерение"
+        },
+        "model_coefficients": {
+          "slope": 0.22,
+          "intercept": 0.096,
+          "unit": "L/(h*kW of rated PTO power)",
+          "source_ids": [
+            "SCEN_METHOD_GRISSO_VT2010",
+            "SCEN_METHOD_GRISSO2004"
+          ]
+        }
+      },
+      "assumptions": {
+        "rated_pto_power_proxy": {
+          "value": 182.2,
+          "unit": "kW",
+          "statement": "Номинальная мощность ВОМ в формуле приблизительно принята равной опубликованной максимальной мощности ВОМ. Источник не подтверждает их равенство."
+        },
+        "throttle": "full_throttle",
+        "load_fraction": 0.8,
+        "engine_and_equipment_rpm": "Не назначены: полная подача не означает одинаковые обороты при любой нагрузке; точек регуляторной характеристики нет.",
+        "calibration": "Обобщённые коэффициенты не калиброваны на этом тракторе/ДВС/исполнении."
+      },
+      "calculation": {
+        "formula": "Q_L_h=(0.22*X+0.096)*P_rated_PTO_kW",
+        "P_rated_PTO_kW_proxy": 182.2,
+        "X": 0.8,
+        "equivalent_pto_power_kw": 145.76,
+        "unrounded_fuel_l_h": 49.5584,
+        "display_fuel_l_h": 49.6,
+        "display_decimals": 1
+      },
+      "notes": "Низкая уверенность. В формуле требуется номинальная мощность ВОМ при номинальных оборотах ДВС; здесь как приближение взят паспортный максимум ВОМ. Это не замер, не норматив и не расход конкретного навесного агрегата. Модель отражает полную подачу (full throttle), а не произвольные обороты. Не прибавлять отдельно расход холостого хода к этой модели. min=max — одно сценарное значение, а не подтверждённый диапазон. Применимость обобщённой зарубежной модели к конкретному трактору РФ не проверена."
+    }
+  ],
+  "relationships": [],
+  "crawl_targets": [],
+  "issues": []
+}

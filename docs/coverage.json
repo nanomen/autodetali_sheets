@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "2026-12-13.2",
+  "title": "Каталог техники и рабочих режимов для рынка РФ",
+  "collected_at": "2026-12-13",
+  "market": "РФ",
+  "scope": "Проверенный стартовый массив открытых технических источников; не полный реестр рынка.",
+  "counts": {
+    "entities": 595,
+    "sources": 152,
+    "documents": 102,
+    "model_index_cards": 92,
+    "normative_reference_cards": 196,
+    "specifications": 4225,
+    "operations": 400,
+    "fuel_observations": 353,
+    "relationships": 108,
+    "machine": 444,
+    "engine": 104,
+    "equipment": 43,
+    "transmission": 4
+  },
+  "field_coverage": {
+    "engine_model": 187,
+    "displacement_l": 186,
+    "power_kw": 212,
+    "rated_rpm": 210,
+    "torque_nm": 194,
+    "torque_rpm": 92,
+    "transmission_model": 19,
+    "transmission_type": 115,
+    "gears_forward": 113,
+    "gears_reverse": 111,
+    "final_drive_ratio": 0,
+    "power_consumed_kw": 13,
+    "pto_rpm": 94
+  },
+  "units": {
+    "displacement_l": "л",
+    "power_kw": "кВт",
+    "power_hp_source": "единица источника",
+    "rated_rpm": "об/мин",
+    "torque_nm": "Н·м",
+    "torque_rpm": "об/мин",
+    "power_consumed_kw": "кВт",
+    "power_consumed_hp": "метрическая л.с.",
+    "flow_l_min": "л/мин",
+    "flow_l_s": "л/с",
+    "pressure_bar": "бар",
+    "pressure_mpa": "МПа",
+    "shaft_rpm": "об/мин",
+    "pump_flow_max_l_min": "л/мин",
+    "hydraulic_relief_pressure_mpa": "МПа",
+    "bsfc_min_g_kwh": "г/(кВт·ч)",
+    "bsfc_g_kwh_max": "г/(кВт·ч)",
+    "operating_power_kw": "кВт",
+    "net_power_kw": "кВт",
+    "gross_power_kw": "кВт",
+    "recommended_carrier_power_hp_min": "л.с.",
+    "recommended_carrier_power_hp_max": "л.с.",
+    "width_m": "м",
+    "head_m": "м",
+    "vacuum_capacity_m3_h": "м³/ч",
+    "pto_rpm": "об/мин",
+    "torque_rpm_min": "об/мин",
+    "torque_rpm_max": "об/мин",
+    "working_speed_km_h": "км/ч",
+    "fuel_l_h_min": "л/ч",
+    "fuel_l_h_max": "л/ч",
+    "power_consumed_kw_max": "кВт",
+    "power_kw_max": "кВт",
+    "power_kw_min": "кВт",
+    "specific_fuel_consumption_g_kwh": "г/(кВт·ч)",
+    "pto_power_kw": "кВт",
+    "power_consumed_hp_max": "метрическая л.с."
+  },
+  "limitations": [
+    "Обнаружение модели не подтверждает наличие в продаже в РФ на дату сбора.",
+    "Архивные и современные исполнения не объединяются автоматически.",
+    "Мощность для выбора трактора отделена от потребляемой мощности агрегата.",
+    "Расход топлива хранится только с режимом, основанием и источником. Пропуск не равен нулю.",
+    "Международные испытания выделены как справочные примеры и скрыты в фильтре РФ.",
+    "Часть технических PDF прочитана через поисковые извлечения. Полные копии документов в поставку не включены."
+  ],
+  "quality": {
+    "market_completeness": "unknown",
+    "market_denominator_defined": false,
+    "all_fields_independently_rechecked": false,
+    "raw_source_documents_archived": false,
+    "field_groups": [
+      {
+        "label": "Машины · Модель ДВС",
+        "filled": 126,
+        "total": 444,
+        "fields": [
+          "engine_model"
+        ]
+      },
+      {
+        "label": "Машины · Объём ДВС",
+        "filled": 91,
+        "total": 444,
+        "fields": [
+          "displacement_l"
+        ]
+      },
+      {
+        "label": "Машины · Мощность ДВС",
+        "filled": 124,
+        "total": 444,
+        "fields": [
+          "power_kw",
+          "power_hp_source"
+        ]
+      },
+      {
+        "label": "Машины · Обороты номинальной мощности",
+        "filled": 109,
+        "total": 444,
+        "fields": [
+          "rated_rpm"
+        ]
+      },
+      {
+        "label": "Машины · Крутящий момент",
+        "filled": 91,
+        "total": 444,
+        "fields": [
+          "torque_nm"
+        ]
+      },
+      {
+        "label": "Машины · Обороты крутящего момента",
+        "filled": 34,
+        "total": 444,
+        "fields": [
+          "torque_rpm",
+          "torque_rpm_min",
+          "torque_rpm_max"
+        ]
+      },
+      {
+        "label": "Машины · Тип или модель КПП",
+        "filled": 115,
+        "total": 444,
+        "fields": [
+          "transmission_type",
+          "transmission_model"
+        ]
+      },
+      {
+        "label": "Машины · Передачи вперёд",
+        "filled": 109,
+        "total": 444,
+        "fields": [
+          "gears_forward"
+        ]
+      },
+      {
+        "label": "Машины · Передачи назад",
+        "filled": 109,
+        "total": 444,
+        "fields": [
+          "gears_reverse"
+        ]
+      },
+      {
+        "label": "Машины · Передаточные числа КПП прямо в карточке",
+        "filled": 0,
+        "total": 444,
+        "fields": [
+          "gear_ratios_forward"
+        ]
+      },
+      {
+        "label": "Машины · Точное значение главной передачи",
+        "filled": 0,
+        "total": 444,
+        "fields": [
+          "final_drive_ratio"
+        ]
+      },
+      {
+        "label": "Оборудование · Потребляемая мощность или её верхний предел",
+        "filled": 19,
+        "total": 43,
+        "fields": [
+          "power_consumed_kw",
+          "power_consumed_kw_max",
+          "power_consumed_hp_max",
+          "power_consumed_hp"
+        ]
+      },
+      {
+        "label": "Оборудование · Обороты вала или ВОМ",
+        "filled": 26,
+        "total": 43,
+        "fields": [
+          "shaft_rpm",
+          "shaft_rpm_max",
+          "pto_rpm"
+        ]
+      },
+      {
+        "label": "Двигатели и калибровки · Объём",
+        "filled": 95,
+        "total": 104,
+        "fields": [
+          "displacement_l"
+        ]
+      },
+      {
+        "label": "Двигатели и калибровки · Мощность",
+        "filled": 104,
+        "total": 104,
+        "fields": [
+          "power_kw",
+          "power_hp_source"
+        ]
+      },
+      {
+        "label": "Двигатели и калибровки · Крутящий момент",
+        "filled": 103,
+        "total": 104,
+        "fields": [
+          "torque_nm"
+        ]
+      },
+      {
+        "label": "Режимы · мощность",
+        "filled": 82,
+        "total": 400,
+        "fields": [
+          "power_kw"
+        ]
+      },
+      {
+        "label": "Режимы · числовой расход л/ч",
+        "filled": 353,
+        "total": 400,
+        "fields": [
+          "fuel_l_h_min",
+          "fuel_l_h_max"
+        ]
+      }
+    ],
+    "source_records_without_document_date": 132,
+    "fuel_status_counts": {
+      "calculated": 43,
+      "normative": 295,
+      "estimated": 12,
+      "measured": 3
+    },
+    "numeric_fuel_points": 353,
+    "fuel_ranges": 0,
+    "international_fuel_points": 3,
+    "numeric_specification_fields": 2311,
+    "curation_issues": 18,
+    "structural_checks": {
+      "summary": "Идентификаторы, источники заполненных полей, связи, временная база и границы расхода проверены сборщиком; целостность SQLite и внешние ключи проверены после записи."
+    },
+    "verification_scope": "Структурная проверка всего массива и выборочная сверка источников. Это не сплошная независимая проверка технической правильности."
+  }
+}

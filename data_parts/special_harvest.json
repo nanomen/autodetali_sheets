@@ -1,0 +1,2654 @@
+{
+  "sources": [
+    {
+      "id": "SP-S-OECD3059",
+      "title": "John Deere 6120M — OECD 2/3059",
+      "url": "https://webfs.oecd.org/TADWEB/agriculture/data/tractor/2017/WebA2_3059_a_0.pdf",
+      "publisher": "OECD / DLG",
+      "document_date": "2017-06-06",
+      "locator": "PDF с. 1–4",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report"
+    },
+    {
+      "id": "SP-S-T11",
+      "title": "ЧЕТРА Т11 — заводские варианты",
+      "url": "https://www.chetra.ru/catalog/buldozers/chetra-t11/",
+      "publisher": "ЧЕТРА",
+      "document_date": null,
+      "locator": "Технические характеристики, моторная установка и трансмиссия",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-T25",
+      "title": "ЧЕТРА Т25 — заводские варианты",
+      "url": "https://www.chetra.ru/catalog/buldozers/chetra-t25/",
+      "publisher": "ЧЕТРА",
+      "document_date": null,
+      "locator": "Таблица технических характеристик; есть расхождение с краткой карточкой",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-T9",
+      "title": "ЧЕТРА Т9",
+      "url": "https://www.chetra.ru/catalog/buldozers/chetra-t9/",
+      "publisher": "ЧЕТРА",
+      "document_date": null,
+      "locator": "Таблица моторной установки и трансмиссии",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-T15",
+      "title": "ЧЕТРА Т15",
+      "url": "https://www.chetra.ru/catalog/buldozers/chetra-t15/",
+      "publisher": "ЧЕТРА",
+      "document_date": null,
+      "locator": "Таблица моторной установки и трансмиссии",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-T30",
+      "title": "ЧЕТРА Т30",
+      "url": "https://service-im.ru/catalog/new/buldozers/chetra-t30",
+      "publisher": "ЧЕТРА / официальная сервисная компания",
+      "document_date": null,
+      "locator": "Таблица моторной установки и трансмиссии",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E160CCT",
+      "title": "UMG E160C CT",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e160ct-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, силовая установка и гидравлика",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E200NC",
+      "title": "UMG E200NC",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e200nc-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, силовая установка и гидравлика",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E225NC",
+      "title": "UMG E225NC",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e225nc-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, двигатель и гидравлическая система",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E225C",
+      "title": "UMG E225C",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e225c-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, двигатель и гидравлическая система",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E245C",
+      "title": "UMG E245C",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e245c-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, двигатель и гидравлическая система",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-E330C",
+      "title": "UMG E330C",
+      "url": "https://www.umg-sdm.com/catalog/gusenichnye-ekskavatory/e330c-gusenichnyy-ekskavator",
+      "publisher": "UMG",
+      "document_date": null,
+      "locator": "Технические характеристики, двигатель и гидравлическая система",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM320",
+      "title": "АМКОДОР 320",
+      "url": "https://amkodor.by/catalog/pogruzchiki/pogruzchiki-universalnye/amkodor-320/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM332C4",
+      "title": "АМКОДОР 332С4 / 332С4-07",
+      "url": "https://amkodor.by/catalog/pogruzchiki/pogruzchiki-universalnye/amkodor-332s4/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM352C",
+      "title": "АМКОДОР 352С",
+      "url": "https://amkodor.by/catalog/pogruzchiki/pogruzchiki-universalnye/pogruzchik-universalnyj-amkodor-352s/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM332B",
+      "title": "АМКОДОР 332В / 332В-01",
+      "url": "https://amkodor.by/catalog/pogruzchiki/pogruzchiki-frontalnye/amkodor-332v/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM211",
+      "title": "АМКОДОР 211",
+      "url": "https://amkodor.by/catalog/pogruzchiki/pogruzchiki-universalnye-s-bortovym-povorotom/amkodor-211/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-AM702EA",
+      "title": "АМКОДОР 702ЕА / 702ЕА-01",
+      "url": "https://amkodor.by/catalog/pogruzchiki/ekskavatory-pogruzchiki/amkodor-702ea/",
+      "publisher": "АМКОДОР",
+      "document_date": null,
+      "locator": "Двигатель, трансмиссия, совместимые рабочие органы",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-STRIGE",
+      "title": "Ростсельмаш STRIGE 2100–3200",
+      "url": "https://rostselmash.com/products/forage-equipment/kosilki-rotornye-serii-strige-2100-3200/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Технические характеристики каждой модели",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-SAPSUN",
+      "title": "Ростсельмаш SAPSUN 2400",
+      "url": "https://rostselmash.com/products/forage-equipment/kosilka-rotornaya-s-konditsionerom-sapsun-2400/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Технические характеристики",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-BERKUT",
+      "title": "Ростсельмаш BERKUT 3200",
+      "url": "https://rostselmash.com/products/forage-equipment/kosilka-rotornaya-pritsepnaya-berkut-3200/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Технические характеристики",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-KSU1",
+      "title": "Ростсельмаш КСУ 1",
+      "url": "https://www.rostselmash.com/products/self-propelled-mowers/ksu-1/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Двигатель, привод ходовой части",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-KSU2",
+      "title": "Ростсельмаш КСУ 2",
+      "url": "https://www.rostselmash.com/products/self-propelled-mowers/ksu-2/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Двигатель, привод ходовой части",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-IMPULSE",
+      "title": "Инструкция Impulse 100/120/150 Classic",
+      "url": "https://krasnodar.gidromolot.ru/files/product-file/ipe-gidromoloty-impulse-100_120_150_classic_02_07_24.pdf",
+      "publisher": "Impulse / ГК Традиция",
+      "document_date": null,
+      "locator": "Инструкция изготовителя на дилерском сервере; PDF с. 7",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_manual"
+    },
+    {
+      "id": "SP-S-KOLIBRI",
+      "title": "Ростсельмаш KOLIBRI 350/471",
+      "url": "https://rostselmash.com/products/forage-equipment/grabli-rotornye-kolibri-350-471/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Таблица технических характеристик",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    },
+    {
+      "id": "SP-S-TUKAN",
+      "title": "Ростсельмаш TUKAN 1600 / 1900 LUXE / HP / HP LUXE",
+      "url": "https://rostselmash.com/products/forage-equipment/press-podborshchik-tyukovyy-tukan-1600/",
+      "publisher": "Ростсельмаш",
+      "document_date": null,
+      "locator": "Таблица технических характеристик четырёх модификаций",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog"
+    }
+  ],
+  "entities": [
+    {
+      "id": "SP-M-JD6120M",
+      "type": "machine",
+      "category": "Трактор, международный эталон",
+      "brand": "John Deere",
+      "model": "6120M",
+      "variant": "OECD 2/3059, 2017; PowerQuad 4WD",
+      "market": "Международный эталон",
+      "source_ids": [
+        "SP-S-OECD3059"
+      ],
+      "specs": {
+        "engine_model": "4045HL500B",
+        "displacement_l": 4.525,
+        "rated_rpm": 2100,
+        "transmission_model": "PowerQuad",
+        "gears_forward": 24,
+        "gears_reverse": 24,
+        "pto_rpm": [
+          540,
+          1000
+        ],
+        "equivalent_crankshaft_torque_nm": 465.2,
+        "equivalent_crankshaft_torque_rpm": 1200
+      },
+      "notes": "Международный измеренный эталон. Не норма РФ. Момент эквивалентный по ВОМ; паспортная мощность ДВС здесь не дана.",
+      "field_sources": {
+        "engine_model": "SP-S-OECD3059",
+        "displacement_l": "SP-S-OECD3059",
+        "rated_rpm": "SP-S-OECD3059",
+        "transmission_model": "SP-S-OECD3059",
+        "gears_forward": "SP-S-OECD3059",
+        "gears_reverse": "SP-S-OECD3059",
+        "pto_rpm": "SP-S-OECD3059",
+        "equivalent_crankshaft_torque_nm": "SP-S-OECD3059",
+        "equivalent_crankshaft_torque_rpm": "SP-S-OECD3059"
+      }
+    },
+    {
+      "id": "SP-M-T11-0",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02Я2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-236НД-2",
+        "displacement_l": 11.15,
+        "power_kw": 154.5,
+        "power_hp_source": 210,
+        "power_basis": "номинальная",
+        "operating_power_kw": 141.5,
+        "rated_rpm": 2100,
+        "bsfc_g_kwh_max": 215,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T11",
+        "displacement_l": "SP-S-T11",
+        "power_kw": "SP-S-T11",
+        "power_hp_source": "SP-S-T11",
+        "power_basis": "SP-S-T11",
+        "operating_power_kw": "SP-S-T11",
+        "rated_rpm": "SP-S-T11",
+        "bsfc_g_kwh_max": "SP-S-T11",
+        "bsfc_basis": "SP-S-T11",
+        "transmission_type": "SP-S-T11",
+        "gears_forward": "SP-S-T11",
+        "gears_reverse": "SP-S-T11"
+      }
+    },
+    {
+      "id": "SP-M-T11-1",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02Я5",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-536",
+        "displacement_l": 6.7,
+        "power_kw": 158,
+        "power_hp_source": 215,
+        "power_basis": "номинальная",
+        "operating_power_kw": 144,
+        "rated_rpm": 2000,
+        "bsfc_g_kwh_max": 207.6,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T11",
+        "displacement_l": "SP-S-T11",
+        "power_kw": "SP-S-T11",
+        "power_hp_source": "SP-S-T11",
+        "power_basis": "SP-S-T11",
+        "operating_power_kw": "SP-S-T11",
+        "rated_rpm": "SP-S-T11",
+        "bsfc_g_kwh_max": "SP-S-T11",
+        "bsfc_basis": "SP-S-T11",
+        "transmission_type": "SP-S-T11",
+        "gears_forward": "SP-S-T11",
+        "gears_reverse": "SP-S-T11"
+      }
+    },
+    {
+      "id": "SP-M-T11-2",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02К2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T11"
+      ],
+      "specs": {
+        "engine_model": "QSB6.7",
+        "displacement_l": 6.7,
+        "power_kw": 158,
+        "power_hp_source": 215,
+        "power_basis": "номинальная",
+        "operating_power_kw": 131.5,
+        "rated_rpm": 2000,
+        "bsfc_g_kwh_max": 223,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T11",
+        "displacement_l": "SP-S-T11",
+        "power_kw": "SP-S-T11",
+        "power_hp_source": "SP-S-T11",
+        "power_basis": "SP-S-T11",
+        "operating_power_kw": "SP-S-T11",
+        "rated_rpm": "SP-S-T11",
+        "bsfc_g_kwh_max": "SP-S-T11",
+        "bsfc_basis": "SP-S-T11",
+        "transmission_type": "SP-S-T11",
+        "gears_forward": "SP-S-T11",
+        "gears_reverse": "SP-S-T11"
+      }
+    },
+    {
+      "id": "SP-M-T25-0",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02Я2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-8501.10",
+        "displacement_l": 25.9,
+        "power_kw": 324,
+        "power_hp_source": 441,
+        "power_basis": "номинальная, по подробной таблице",
+        "operating_power_kw": 298,
+        "rated_rpm": 1800,
+        "bsfc_g_kwh_max": 236.5,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T25",
+        "displacement_l": "SP-S-T25",
+        "power_kw": "SP-S-T25",
+        "power_hp_source": "SP-S-T25",
+        "power_basis": "SP-S-T25",
+        "operating_power_kw": "SP-S-T25",
+        "rated_rpm": "SP-S-T25",
+        "bsfc_g_kwh_max": "SP-S-T25",
+        "bsfc_basis": "SP-S-T25",
+        "transmission_type": "SP-S-T25",
+        "gears_forward": "SP-S-T25",
+        "gears_reverse": "SP-S-T25"
+      }
+    },
+    {
+      "id": "SP-M-T25-1",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02К2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "specs": {
+        "engine_model": "QSZ13",
+        "displacement_l": 13,
+        "power_kw": 335,
+        "power_hp_source": 456,
+        "power_basis": "номинальная, по подробной таблице",
+        "operating_power_kw": 317,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 214.4,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "В краткой карточке 328 кВт/446 л.с.; подробная таблица модификаций даёт 335/456. Требуется сверка конкретного исполнения.",
+      "field_sources": {
+        "engine_model": "SP-S-T25",
+        "displacement_l": "SP-S-T25",
+        "power_kw": "SP-S-T25",
+        "power_hp_source": "SP-S-T25",
+        "power_basis": "SP-S-T25",
+        "operating_power_kw": "SP-S-T25",
+        "rated_rpm": "SP-S-T25",
+        "bsfc_g_kwh_max": "SP-S-T25",
+        "bsfc_basis": "SP-S-T25",
+        "transmission_type": "SP-S-T25",
+        "gears_forward": "SP-S-T25",
+        "gears_reverse": "SP-S-T25"
+      }
+    },
+    {
+      "id": "SP-M-T25-2",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02Я2М",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-8501.10",
+        "displacement_l": 25.9,
+        "power_kw": 324,
+        "power_hp_source": 441,
+        "power_basis": "номинальная, по подробной таблице",
+        "operating_power_kw": 298,
+        "rated_rpm": 1800,
+        "bsfc_g_kwh_max": 236.5,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T25",
+        "displacement_l": "SP-S-T25",
+        "power_kw": "SP-S-T25",
+        "power_hp_source": "SP-S-T25",
+        "power_basis": "SP-S-T25",
+        "operating_power_kw": "SP-S-T25",
+        "rated_rpm": "SP-S-T25",
+        "bsfc_g_kwh_max": "SP-S-T25",
+        "bsfc_basis": "SP-S-T25",
+        "transmission_type": "SP-S-T25",
+        "gears_forward": "SP-S-T25",
+        "gears_reverse": "SP-S-T25"
+      }
+    },
+    {
+      "id": "SP-M-T25-3",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02К2М",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T25"
+      ],
+      "specs": {
+        "engine_model": "QSZ13",
+        "displacement_l": 13,
+        "power_kw": 335,
+        "power_hp_source": 456,
+        "power_basis": "номинальная, по подробной таблице",
+        "operating_power_kw": 317,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 214.4,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "В краткой карточке 328 кВт/446 л.с.; подробная таблица модификаций даёт 335/456. Требуется сверка конкретного исполнения.",
+      "field_sources": {
+        "engine_model": "SP-S-T25",
+        "displacement_l": "SP-S-T25",
+        "power_kw": "SP-S-T25",
+        "power_hp_source": "SP-S-T25",
+        "power_basis": "SP-S-T25",
+        "operating_power_kw": "SP-S-T25",
+        "rated_rpm": "SP-S-T25",
+        "bsfc_g_kwh_max": "SP-S-T25",
+        "bsfc_basis": "SP-S-T25",
+        "transmission_type": "SP-S-T25",
+        "gears_forward": "SP-S-T25",
+        "gears_reverse": "SP-S-T25"
+      }
+    },
+    {
+      "id": "SP-M-T9-0",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01Я2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-236НБ-2",
+        "displacement_l": 11.15,
+        "power_kw": 121,
+        "power_hp_source": 165,
+        "power_basis": "номинальная",
+        "operating_power_kw": 110,
+        "rated_rpm": 1800,
+        "bsfc_g_kwh_max": 238,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T9",
+        "displacement_l": "SP-S-T9",
+        "power_kw": "SP-S-T9",
+        "power_hp_source": "SP-S-T9",
+        "power_basis": "SP-S-T9",
+        "operating_power_kw": "SP-S-T9",
+        "rated_rpm": "SP-S-T9",
+        "bsfc_g_kwh_max": "SP-S-T9",
+        "bsfc_basis": "SP-S-T9",
+        "transmission_type": "SP-S-T9",
+        "gears_forward": "SP-S-T9",
+        "gears_reverse": "SP-S-T9"
+      }
+    },
+    {
+      "id": "SP-M-T9-1",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01К2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "specs": {
+        "engine_model": "QSB6.7",
+        "displacement_l": 6.7,
+        "power_kw": 131,
+        "power_hp_source": 178,
+        "power_basis": "номинальная",
+        "operating_power_kw": 108,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 225,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T9",
+        "displacement_l": "SP-S-T9",
+        "power_kw": "SP-S-T9",
+        "power_hp_source": "SP-S-T9",
+        "power_basis": "SP-S-T9",
+        "operating_power_kw": "SP-S-T9",
+        "rated_rpm": "SP-S-T9",
+        "bsfc_g_kwh_max": "SP-S-T9",
+        "bsfc_basis": "SP-S-T9",
+        "transmission_type": "SP-S-T9",
+        "gears_forward": "SP-S-T9",
+        "gears_reverse": "SP-S-T9"
+      }
+    },
+    {
+      "id": "SP-M-T9-2",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01W2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T9"
+      ],
+      "specs": {
+        "engine_model": "Weichai WP6",
+        "displacement_l": 6.75,
+        "power_kw": 140,
+        "power_hp_source": 190,
+        "power_basis": "номинальная",
+        "operating_power_kw": 120,
+        "rated_rpm": 2000,
+        "bsfc_g_kwh_max": 237,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T9",
+        "displacement_l": "SP-S-T9",
+        "power_kw": "SP-S-T9",
+        "power_hp_source": "SP-S-T9",
+        "power_basis": "SP-S-T9",
+        "operating_power_kw": "SP-S-T9",
+        "rated_rpm": "SP-S-T9",
+        "bsfc_g_kwh_max": "SP-S-T9",
+        "bsfc_basis": "SP-S-T9",
+        "transmission_type": "SP-S-T9",
+        "gears_forward": "SP-S-T9",
+        "gears_reverse": "SP-S-T9"
+      }
+    },
+    {
+      "id": "SP-M-T15-0",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т15",
+      "variant": "Т15.02Я2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T15"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-238НД7-1",
+        "displacement_l": 14.86,
+        "power_kw": 184,
+        "power_hp_source": 250,
+        "power_basis": "номинальная",
+        "operating_power_kw": 171,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 215,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T15",
+        "displacement_l": "SP-S-T15",
+        "power_kw": "SP-S-T15",
+        "power_hp_source": "SP-S-T15",
+        "power_basis": "SP-S-T15",
+        "operating_power_kw": "SP-S-T15",
+        "rated_rpm": "SP-S-T15",
+        "bsfc_g_kwh_max": "SP-S-T15",
+        "bsfc_basis": "SP-S-T15",
+        "transmission_type": "SP-S-T15",
+        "gears_forward": "SP-S-T15",
+        "gears_reverse": "SP-S-T15"
+      }
+    },
+    {
+      "id": "SP-M-T15-1",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т15",
+      "variant": "Т15.02Я2М",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T15"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-238НД7-1",
+        "displacement_l": 14.86,
+        "power_kw": 184,
+        "power_hp_source": 250,
+        "power_basis": "номинальная",
+        "operating_power_kw": 171,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 215,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T15",
+        "displacement_l": "SP-S-T15",
+        "power_kw": "SP-S-T15",
+        "power_hp_source": "SP-S-T15",
+        "power_basis": "SP-S-T15",
+        "operating_power_kw": "SP-S-T15",
+        "rated_rpm": "SP-S-T15",
+        "bsfc_g_kwh_max": "SP-S-T15",
+        "bsfc_basis": "SP-S-T15",
+        "transmission_type": "SP-S-T15",
+        "gears_forward": "SP-S-T15",
+        "gears_reverse": "SP-S-T15"
+      }
+    },
+    {
+      "id": "SP-M-T30-0",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т30",
+      "variant": "Т30.03Т2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T30"
+      ],
+      "specs": {
+        "engine_model": "ТМЗ-8523.10",
+        "displacement_l": 17.24,
+        "power_kw": 372,
+        "power_hp_source": 506,
+        "power_basis": "номинальная",
+        "operating_power_kw": 327,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 224.6,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T30",
+        "displacement_l": "SP-S-T30",
+        "power_kw": "SP-S-T30",
+        "power_hp_source": "SP-S-T30",
+        "power_basis": "SP-S-T30",
+        "operating_power_kw": "SP-S-T30",
+        "rated_rpm": "SP-S-T30",
+        "bsfc_g_kwh_max": "SP-S-T30",
+        "bsfc_basis": "SP-S-T30",
+        "transmission_type": "SP-S-T30",
+        "gears_forward": "SP-S-T30",
+        "gears_reverse": "SP-S-T30"
+      }
+    },
+    {
+      "id": "SP-M-T30-1",
+      "type": "machine",
+      "category": "Бульдозер",
+      "brand": "ЧЕТРА",
+      "model": "Т30",
+      "variant": "Т30.03К2",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-T30"
+      ],
+      "specs": {
+        "engine_model": "QSZ13",
+        "displacement_l": 13,
+        "power_kw": 372,
+        "power_hp_source": 506,
+        "power_basis": "номинальная",
+        "operating_power_kw": 323,
+        "rated_rpm": 1900,
+        "bsfc_g_kwh_max": 210.8,
+        "bsfc_basis": "при эксплуатационной мощности, не более",
+        "transmission_type": "гидромеханическая, гидротрансформатор и планетарная КПП",
+        "gears_forward": 3,
+        "gears_reverse": 3
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-T30",
+        "displacement_l": "SP-S-T30",
+        "power_kw": "SP-S-T30",
+        "power_hp_source": "SP-S-T30",
+        "power_basis": "SP-S-T30",
+        "operating_power_kw": "SP-S-T30",
+        "rated_rpm": "SP-S-T30",
+        "bsfc_g_kwh_max": "SP-S-T30",
+        "bsfc_basis": "SP-S-T30",
+        "transmission_type": "SP-S-T30",
+        "gears_forward": "SP-S-T30",
+        "gears_reverse": "SP-S-T30"
+      }
+    },
+    {
+      "id": "SP-M-E160CCT",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E160C CT",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E160CCT"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 88,
+        "power_hp_source": 120,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 1950,
+        "torque_nm": 450,
+        "torque_rpm_min": 1100,
+        "torque_rpm_max": 1800,
+        "pump_flow_l_min_max": 320,
+        "aux_flow_l_min_max": 150,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Предельные подача и давление не являются подтверждённой одновременной рабочей точкой. Потребляемая мощность операций и л/ч не опубликованы.",
+      "field_sources": {
+        "engine_model": "SP-S-E160CCT",
+        "power_kw": "SP-S-E160CCT",
+        "power_hp_source": "SP-S-E160CCT",
+        "power_basis": "SP-S-E160CCT",
+        "rated_rpm": "SP-S-E160CCT",
+        "torque_nm": "SP-S-E160CCT",
+        "torque_rpm_min": "SP-S-E160CCT",
+        "torque_rpm_max": "SP-S-E160CCT",
+        "pump_flow_l_min_max": "SP-S-E160CCT",
+        "aux_flow_l_min_max": "SP-S-E160CCT",
+        "working_pressure_bar": "SP-S-E160CCT",
+        "pressure_bar_max": "SP-S-E160CCT",
+        "travel_speed_ranges": "SP-S-E160CCT"
+      }
+    },
+    {
+      "id": "SP-M-E200NC",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E200NC",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E200NC"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 119,
+        "power_hp_source": 162,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 1950,
+        "torque_nm": 625,
+        "torque_rpm_min": 1300,
+        "torque_rpm_max": 1600,
+        "pump_flow_l_min_max": 320,
+        "aux_flow_l_min_max": 150,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Предельные подача и давление не являются подтверждённой одновременной рабочей точкой. Потребляемая мощность операций и л/ч не опубликованы.",
+      "field_sources": {
+        "engine_model": "SP-S-E200NC",
+        "power_kw": "SP-S-E200NC",
+        "power_hp_source": "SP-S-E200NC",
+        "power_basis": "SP-S-E200NC",
+        "rated_rpm": "SP-S-E200NC",
+        "torque_nm": "SP-S-E200NC",
+        "torque_rpm_min": "SP-S-E200NC",
+        "torque_rpm_max": "SP-S-E200NC",
+        "pump_flow_l_min_max": "SP-S-E200NC",
+        "aux_flow_l_min_max": "SP-S-E200NC",
+        "working_pressure_bar": "SP-S-E200NC",
+        "pressure_bar_max": "SP-S-E200NC",
+        "travel_speed_ranges": "SP-S-E200NC"
+      }
+    },
+    {
+      "id": "SP-M-E225NC",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E225NC",
+      "variant": "по заводской таблице",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E225NC"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 132,
+        "power_hp_source": 180,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 1950,
+        "torque_nm": 750,
+        "torque_rpm_min": 1300,
+        "torque_rpm_max": 1600,
+        "pump_flow_l_min_max": 448,
+        "aux_flow_l_min_max": 210,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Максимальные расход и давление не являются одной одновременной рабочей точкой.",
+      "field_sources": {
+        "engine_model": "SP-S-E225NC",
+        "power_kw": "SP-S-E225NC",
+        "power_hp_source": "SP-S-E225NC",
+        "power_basis": "SP-S-E225NC",
+        "rated_rpm": "SP-S-E225NC",
+        "torque_nm": "SP-S-E225NC",
+        "torque_rpm_min": "SP-S-E225NC",
+        "torque_rpm_max": "SP-S-E225NC",
+        "pump_flow_l_min_max": "SP-S-E225NC",
+        "aux_flow_l_min_max": "SP-S-E225NC",
+        "working_pressure_bar": "SP-S-E225NC",
+        "pressure_bar_max": "SP-S-E225NC",
+        "travel_speed_ranges": "SP-S-E225NC"
+      }
+    },
+    {
+      "id": "SP-M-E225C",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E225C",
+      "variant": "по заводской таблице",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E225C"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 132,
+        "power_hp_source": 180,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 1950,
+        "torque_nm": 750,
+        "torque_rpm_min": 1300,
+        "torque_rpm_max": 1600,
+        "pump_flow_l_min_max": 448,
+        "aux_flow_l_min_max": 210,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Максимальные расход и давление не являются одной одновременной рабочей точкой.",
+      "field_sources": {
+        "engine_model": "SP-S-E225C",
+        "power_kw": "SP-S-E225C",
+        "power_hp_source": "SP-S-E225C",
+        "power_basis": "SP-S-E225C",
+        "rated_rpm": "SP-S-E225C",
+        "torque_nm": "SP-S-E225C",
+        "torque_rpm_min": "SP-S-E225C",
+        "torque_rpm_max": "SP-S-E225C",
+        "pump_flow_l_min_max": "SP-S-E225C",
+        "aux_flow_l_min_max": "SP-S-E225C",
+        "working_pressure_bar": "SP-S-E225C",
+        "pressure_bar_max": "SP-S-E225C",
+        "travel_speed_ranges": "SP-S-E225C"
+      }
+    },
+    {
+      "id": "SP-M-E245C",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E245C",
+      "variant": "по заводской таблице",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E245C"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 132,
+        "power_hp_source": 180,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 1950,
+        "torque_nm": 750,
+        "torque_rpm_min": 1300,
+        "torque_rpm_max": 1600,
+        "pump_flow_l_min_max": 448,
+        "aux_flow_l_min_max": 210,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Максимальные расход и давление не являются одной одновременной рабочей точкой.",
+      "field_sources": {
+        "engine_model": "SP-S-E245C",
+        "power_kw": "SP-S-E245C",
+        "power_hp_source": "SP-S-E245C",
+        "power_basis": "SP-S-E245C",
+        "rated_rpm": "SP-S-E245C",
+        "torque_nm": "SP-S-E245C",
+        "torque_rpm_min": "SP-S-E245C",
+        "torque_rpm_max": "SP-S-E245C",
+        "pump_flow_l_min_max": "SP-S-E245C",
+        "aux_flow_l_min_max": "SP-S-E245C",
+        "working_pressure_bar": "SP-S-E245C",
+        "pressure_bar_max": "SP-S-E245C",
+        "travel_speed_ranges": "SP-S-E245C"
+      }
+    },
+    {
+      "id": "SP-M-E330C",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E330C",
+      "variant": "по заводской таблице",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E330C"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-536",
+        "power_kw": 190,
+        "power_hp_source": 258,
+        "power_basis": "мощность двигателя по каталогу",
+        "rated_rpm": 2000,
+        "torque_nm": 1095,
+        "torque_rpm_min": 1200,
+        "torque_rpm_max": 1600,
+        "pump_flow_l_min_max": 640,
+        "aux_flow_l_min_max": 289,
+        "working_pressure_bar": 340,
+        "pressure_bar_max": 370,
+        "travel_speed_ranges": 2
+      },
+      "notes": "Максимальные расход и давление не являются одной одновременной рабочей точкой.",
+      "field_sources": {
+        "engine_model": "SP-S-E330C",
+        "power_kw": "SP-S-E330C",
+        "power_hp_source": "SP-S-E330C",
+        "power_basis": "SP-S-E330C",
+        "rated_rpm": "SP-S-E330C",
+        "torque_nm": "SP-S-E330C",
+        "torque_rpm_min": "SP-S-E330C",
+        "torque_rpm_max": "SP-S-E330C",
+        "pump_flow_l_min_max": "SP-S-E330C",
+        "aux_flow_l_min_max": "SP-S-E330C",
+        "working_pressure_bar": "SP-S-E330C",
+        "pressure_bar_max": "SP-S-E330C",
+        "travel_speed_ranges": "SP-S-E330C"
+      }
+    },
+    {
+      "id": "SP-M-E225C-KD",
+      "type": "machine",
+      "category": "Гусеничный экскаватор",
+      "brand": "UMG",
+      "model": "E225C",
+      "variant": "опция КАМА-ДИЗЕЛЬ серии 667",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-E225C"
+      ],
+      "specs": {
+        "engine_model": "КАМА-ДИЗЕЛЬ 667 (серия)",
+        "power_kw": 125,
+        "power_basis": "мощность из описания опционального двигателя"
+      },
+      "notes": "Отдельное исполнение в описании производителя. Параметры ЯМЗ не перенесены.",
+      "field_sources": {
+        "engine_model": "SP-S-E225C",
+        "power_kw": "SP-S-E225C",
+        "power_basis": "SP-S-E225C"
+      }
+    },
+    {
+      "id": "SP-M-AM320-0",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "320",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM320"
+      ],
+      "specs": {
+        "engine_model": "Д-245.43S2",
+        "power_kw": 62,
+        "power_basis": "номинальная",
+        "transmission_type": "гидрообъёмная",
+        "power_hp_source": 84,
+        "travel_ranges_forward": 2,
+        "travel_ranges_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM320",
+        "power_kw": "SP-S-AM320",
+        "power_basis": "SP-S-AM320",
+        "transmission_type": "SP-S-AM320",
+        "power_hp_source": "SP-S-AM320",
+        "travel_ranges_forward": "SP-S-AM320",
+        "travel_ranges_reverse": "SP-S-AM320"
+      }
+    },
+    {
+      "id": "SP-M-AM332C4-0",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "332С4",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM332C4"
+      ],
+      "specs": {
+        "engine_model": "Д-260.2",
+        "power_kw": 95.6,
+        "power_basis": "номинальная",
+        "transmission_type": "гидромеханическая",
+        "power_hp_source": 130,
+        "gears_forward": 4,
+        "gears_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM332C4",
+        "power_kw": "SP-S-AM332C4",
+        "power_basis": "SP-S-AM332C4",
+        "transmission_type": "SP-S-AM332C4",
+        "power_hp_source": "SP-S-AM332C4",
+        "gears_forward": "SP-S-AM332C4",
+        "gears_reverse": "SP-S-AM332C4"
+      }
+    },
+    {
+      "id": "SP-M-AM332C4-1",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "332С4-07",
+      "variant": "электрическое управление трансмиссией",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM332C4"
+      ],
+      "specs": {
+        "engine_model": "Д-260.2",
+        "power_kw": 95.6,
+        "power_basis": "номинальная",
+        "transmission_type": "гидромеханическая",
+        "power_hp_source": 130,
+        "gears_forward": 4,
+        "gears_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM332C4",
+        "power_kw": "SP-S-AM332C4",
+        "power_basis": "SP-S-AM332C4",
+        "transmission_type": "SP-S-AM332C4",
+        "power_hp_source": "SP-S-AM332C4",
+        "gears_forward": "SP-S-AM332C4",
+        "gears_reverse": "SP-S-AM332C4"
+      }
+    },
+    {
+      "id": "SP-M-AM352C-0",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "352С",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM352C"
+      ],
+      "specs": {
+        "engine_model": "Д-260.9",
+        "power_kw": 132,
+        "power_basis": "номинальная",
+        "transmission_type": "гидромеханическая",
+        "power_hp_source": 180,
+        "gears_forward": 4,
+        "gears_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM352C",
+        "power_kw": "SP-S-AM352C",
+        "power_basis": "SP-S-AM352C",
+        "transmission_type": "SP-S-AM352C",
+        "power_hp_source": "SP-S-AM352C",
+        "gears_forward": "SP-S-AM352C",
+        "gears_reverse": "SP-S-AM352C"
+      }
+    },
+    {
+      "id": "SP-M-AM332B-0",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "332В",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM332B"
+      ],
+      "specs": {
+        "engine_model": "Д-260.2",
+        "power_kw": 95.6,
+        "power_basis": "номинальная",
+        "transmission_type": "гидромеханическая",
+        "power_hp_source": 130,
+        "gears_forward": 4,
+        "gears_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM332B",
+        "power_kw": "SP-S-AM332B",
+        "power_basis": "SP-S-AM332B",
+        "transmission_type": "SP-S-AM332B",
+        "power_hp_source": "SP-S-AM332B",
+        "gears_forward": "SP-S-AM332B",
+        "gears_reverse": "SP-S-AM332B"
+      }
+    },
+    {
+      "id": "SP-M-AM332B-1",
+      "type": "machine",
+      "category": "Погрузчик",
+      "brand": "АМКОДОР",
+      "model": "332В-01",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM332B"
+      ],
+      "specs": {
+        "engine_model": "Д-260.2",
+        "power_kw": 95.6,
+        "power_basis": "номинальная",
+        "transmission_type": "гидромеханическая",
+        "power_hp_source": 130,
+        "gears_forward": 4,
+        "gears_reverse": 2
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM332B",
+        "power_kw": "SP-S-AM332B",
+        "power_basis": "SP-S-AM332B",
+        "transmission_type": "SP-S-AM332B",
+        "power_hp_source": "SP-S-AM332B",
+        "gears_forward": "SP-S-AM332B",
+        "gears_reverse": "SP-S-AM332B"
+      }
+    },
+    {
+      "id": "SP-M-AM211-0",
+      "type": "machine",
+      "category": "Мини-погрузчик",
+      "brand": "АМКОДОР",
+      "model": "211",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "engine_model": "Д-243",
+        "power_kw": 59.6,
+        "power_basis": "номинальная",
+        "transmission_type": "гидрообъёмная, независимый привод бортов",
+        "power_hp_source": 81,
+        "rated_rpm": 2200
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM211",
+        "power_kw": "SP-S-AM211",
+        "power_basis": "SP-S-AM211",
+        "transmission_type": "SP-S-AM211",
+        "power_hp_source": "SP-S-AM211",
+        "rated_rpm": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-M-AM702EA-0",
+      "type": "machine",
+      "category": "Экскаватор-погрузчик",
+      "brand": "АМКОДОР",
+      "model": "702ЕА",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM702EA"
+      ],
+      "specs": {
+        "engine_model": "Д-245.5",
+        "power_kw": 65,
+        "power_basis": "номинальная",
+        "transmission_type": "механическая",
+        "gears_forward": 8,
+        "gears_reverse": 8
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM702EA",
+        "power_kw": "SP-S-AM702EA",
+        "power_basis": "SP-S-AM702EA",
+        "transmission_type": "SP-S-AM702EA",
+        "gears_forward": "SP-S-AM702EA",
+        "gears_reverse": "SP-S-AM702EA"
+      }
+    },
+    {
+      "id": "SP-M-AM702EA-1",
+      "type": "machine",
+      "category": "Экскаватор-погрузчик",
+      "brand": "АМКОДОР",
+      "model": "702ЕА-01",
+      "variant": "по заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM702EA"
+      ],
+      "specs": {
+        "engine_model": "Д-245.5",
+        "power_kw": 65,
+        "power_basis": "номинальная",
+        "transmission_type": "механическая",
+        "gears_forward": 8,
+        "gears_reverse": 8
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-AM702EA",
+        "power_kw": "SP-S-AM702EA",
+        "power_basis": "SP-S-AM702EA",
+        "transmission_type": "SP-S-AM702EA",
+        "gears_forward": "SP-S-AM702EA",
+        "gears_reverse": "SP-S-AM702EA"
+      }
+    },
+    {
+      "id": "SP-E-STRIGE2100",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "STRIGE 2100",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 2850,
+        "working_width_m": 2.1,
+        "power_consumed_kw_max": 35,
+        "power_consumed_hp_max": 48,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-STRIGE",
+        "rotor_rpm": "SP-S-STRIGE",
+        "working_width_m": "SP-S-STRIGE",
+        "power_consumed_kw_max": "SP-S-STRIGE",
+        "power_consumed_hp_max": "SP-S-STRIGE",
+        "power_basis": "SP-S-STRIGE",
+        "drive_type": "SP-S-STRIGE"
+      }
+    },
+    {
+      "id": "SP-E-STRIGE2400",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "STRIGE 2400",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 2850,
+        "working_width_m": 2.4,
+        "power_consumed_kw_max": 35,
+        "power_consumed_hp_max": 48,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-STRIGE",
+        "rotor_rpm": "SP-S-STRIGE",
+        "working_width_m": "SP-S-STRIGE",
+        "power_consumed_kw_max": "SP-S-STRIGE",
+        "power_consumed_hp_max": "SP-S-STRIGE",
+        "power_basis": "SP-S-STRIGE",
+        "drive_type": "SP-S-STRIGE"
+      }
+    },
+    {
+      "id": "SP-E-STRIGE2800",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "STRIGE 2800",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 2850,
+        "working_width_m": 2.8,
+        "power_consumed_kw_max": 50,
+        "power_consumed_hp_max": 68,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-STRIGE",
+        "rotor_rpm": "SP-S-STRIGE",
+        "working_width_m": "SP-S-STRIGE",
+        "power_consumed_kw_max": "SP-S-STRIGE",
+        "power_consumed_hp_max": "SP-S-STRIGE",
+        "power_basis": "SP-S-STRIGE",
+        "drive_type": "SP-S-STRIGE"
+      }
+    },
+    {
+      "id": "SP-E-STRIGE3200",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "STRIGE 3200",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 2850,
+        "working_width_m": 3.2,
+        "power_consumed_kw_max": 55,
+        "power_consumed_hp_max": 75,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-STRIGE",
+        "rotor_rpm": "SP-S-STRIGE",
+        "working_width_m": "SP-S-STRIGE",
+        "power_consumed_kw_max": "SP-S-STRIGE",
+        "power_consumed_hp_max": "SP-S-STRIGE",
+        "power_basis": "SP-S-STRIGE",
+        "drive_type": "SP-S-STRIGE"
+      }
+    },
+    {
+      "id": "SP-E-SAPSUN2400",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "SAPSUN 2400",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-SAPSUN"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 2850,
+        "working_width_m": 2.4,
+        "power_consumed_kw_max": 46,
+        "power_consumed_hp_max": 63,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-SAPSUN",
+        "rotor_rpm": "SP-S-SAPSUN",
+        "working_width_m": "SP-S-SAPSUN",
+        "power_consumed_kw_max": "SP-S-SAPSUN",
+        "power_consumed_hp_max": "SP-S-SAPSUN",
+        "power_basis": "SP-S-SAPSUN",
+        "drive_type": "SP-S-SAPSUN"
+      }
+    },
+    {
+      "id": "SP-E-BERKUT3200",
+      "type": "equipment",
+      "category": "Косилка",
+      "brand": "Ростсельмаш",
+      "model": "BERKUT 3200",
+      "variant": "по заводскому каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-BERKUT"
+      ],
+      "specs": {
+        "pto_rpm": 1000,
+        "rotor_rpm": 3000,
+        "working_width_m": 3.2,
+        "power_consumed_kw_max": 55,
+        "power_consumed_hp_max": 75,
+        "power_basis": "паспортная потребляемая мощность, не более",
+        "drive_type": "ВОМ",
+        "power_value_type": "upper_bound"
+      },
+      "notes": "Указан верхний предел потребления, не средняя мощность смены и не минимальная мощность трактора.",
+      "field_sources": {
+        "pto_rpm": "SP-S-BERKUT",
+        "rotor_rpm": "SP-S-BERKUT",
+        "working_width_m": "SP-S-BERKUT",
+        "power_consumed_kw_max": "SP-S-BERKUT",
+        "power_consumed_hp_max": "SP-S-BERKUT",
+        "power_basis": "SP-S-BERKUT",
+        "drive_type": "SP-S-BERKUT"
+      }
+    },
+    {
+      "id": "SP-M-KSU1",
+      "type": "machine",
+      "category": "Самоходная косилка",
+      "brand": "Ростсельмаш",
+      "model": "КСУ 1",
+      "variant": "по текущему каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-KSU1"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-534",
+        "power_kw": 132.4,
+        "power_hp_source": 180,
+        "power_basis": "номинальная",
+        "rated_rpm": 2100,
+        "transmission_type": "гидрообъёмный привод ходовой части"
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-KSU1",
+        "power_kw": "SP-S-KSU1",
+        "power_hp_source": "SP-S-KSU1",
+        "power_basis": "SP-S-KSU1",
+        "rated_rpm": "SP-S-KSU1",
+        "transmission_type": "SP-S-KSU1"
+      }
+    },
+    {
+      "id": "SP-M-KSU2",
+      "type": "machine",
+      "category": "Самоходная косилка",
+      "brand": "Ростсельмаш",
+      "model": "КСУ 2",
+      "variant": "по текущему каталогу",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-KSU2"
+      ],
+      "specs": {
+        "engine_model": "ЯМЗ-536",
+        "power_kw": 191.2,
+        "power_hp_source": 260,
+        "power_basis": "номинальная",
+        "rated_rpm": 2200,
+        "transmission_type": "гидрообъёмный привод ходовой части"
+      },
+      "notes": "",
+      "field_sources": {
+        "engine_model": "SP-S-KSU2",
+        "power_kw": "SP-S-KSU2",
+        "power_hp_source": "SP-S-KSU2",
+        "power_basis": "SP-S-KSU2",
+        "rated_rpm": "SP-S-KSU2",
+        "transmission_type": "SP-S-KSU2"
+      }
+    },
+    {
+      "id": "SP-E-AM211-0",
+      "type": "equipment",
+      "category": "Гидромолот",
+      "brand": "АМКОДОР",
+      "model": "211.45.91.010",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "hammer_model": "DELTA F-4",
+        "impact_rate_min": 550,
+        "impact_rate_max": 1200
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "hammer_model": "SP-S-AM211",
+        "impact_rate_min": "SP-S-AM211",
+        "impact_rate_max": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-1",
+      "type": "equipment",
+      "category": "Шнековый бур",
+      "brand": "АМКОДОР",
+      "model": "208.46.37.000",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "equipment_rpm_max": 106,
+        "auger_diameter_mm": 250,
+        "drive_type": "гидромотор ГПР-Ф-630"
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "equipment_rpm_max": "SP-S-AM211",
+        "auger_diameter_mm": "SP-S-AM211",
+        "drive_type": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-2",
+      "type": "equipment",
+      "category": "Бетоносмеситель",
+      "brand": "АМКОДОР",
+      "model": "208.46.35.000",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "mixing_volume_l_min": 250,
+        "loading_volume_l_min": 375
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "mixing_volume_l_min": "SP-S-AM211",
+        "loading_volume_l_min": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-3",
+      "type": "equipment",
+      "category": "Экскаваторное оборудование",
+      "brand": "АМКОДОР",
+      "model": "208В.70.00.000",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "bucket_volume_m3_min": 0.08,
+        "digging_depth_mm_min": 2600
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "bucket_volume_m3_min": "SP-S-AM211",
+        "digging_depth_mm_min": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-4",
+      "type": "equipment",
+      "category": "V-образный отвал для снега",
+      "brand": "АМКОДОР",
+      "model": "АДЗ-211.46.61.000",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "working_width_mm_min": 1990,
+        "working_width_mm_max": 2150,
+        "blade_adjustment": "гидравлическое"
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "working_width_mm_min": "SP-S-AM211",
+        "working_width_mm_max": "SP-S-AM211",
+        "blade_adjustment": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-5",
+      "type": "equipment",
+      "category": "Фрезерно-роторный снегоочиститель",
+      "brand": "АМКОДОР",
+      "model": "208.46.55.000",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "rotor_rev_per_second": 12.8,
+        "cutter_rev_per_second": 5.2,
+        "working_width_mm_min": 2000,
+        "snow_height_mm_max": 250
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "rotor_rev_per_second": "SP-S-AM211",
+        "cutter_rev_per_second": "SP-S-AM211",
+        "working_width_mm_min": "SP-S-AM211",
+        "snow_height_mm_max": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-AM211-6",
+      "type": "equipment",
+      "category": "Щётка",
+      "brand": "АМКОДОР",
+      "model": "208.46.07.010-01",
+      "variant": "из перечня рабочих органов АМКОДОР 211",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "specs": {
+        "working_width_mm_min": 2000,
+        "turn_angle_deg": 30
+      },
+      "notes": "Паспортные мощность потребления и расход л/ч в карточке отсутствуют.",
+      "field_sources": {
+        "working_width_mm_min": "SP-S-AM211",
+        "turn_angle_deg": "SP-S-AM211"
+      }
+    },
+    {
+      "id": "SP-E-IMP100",
+      "type": "equipment",
+      "category": "Гидромолот",
+      "brand": "Impulse",
+      "model": "100 Classic",
+      "variant": "без опционального напорного аккумулятора",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "specs": {
+        "flow_l_min_min": 30,
+        "flow_l_min_max": 50,
+        "pressure_bar_min": 90,
+        "pressure_bar_max": 130,
+        "relief_setting_bar": 180,
+        "impact_energy_j": 630,
+        "impact_rate_min": 800,
+        "impact_rate_max": 1600,
+        "drive_type": "гидравлический"
+      },
+      "notes": "Диапазоны подачи и давления — требования к контуру; крайние значения не доказаны как одновременно достижимые. Не являются готовой картой мощности/л/ч.",
+      "field_sources": {
+        "flow_l_min_min": "SP-S-IMPULSE",
+        "flow_l_min_max": "SP-S-IMPULSE",
+        "pressure_bar_min": "SP-S-IMPULSE",
+        "pressure_bar_max": "SP-S-IMPULSE",
+        "relief_setting_bar": "SP-S-IMPULSE",
+        "impact_energy_j": "SP-S-IMPULSE",
+        "impact_rate_min": "SP-S-IMPULSE",
+        "impact_rate_max": "SP-S-IMPULSE",
+        "drive_type": "SP-S-IMPULSE"
+      }
+    },
+    {
+      "id": "SP-E-IMP120",
+      "type": "equipment",
+      "category": "Гидромолот",
+      "brand": "Impulse",
+      "model": "120 Classic",
+      "variant": "без опционального напорного аккумулятора",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "specs": {
+        "flow_l_min_min": 30,
+        "flow_l_min_max": 70,
+        "pressure_bar_min": 90,
+        "pressure_bar_max": 130,
+        "relief_setting_bar": 180,
+        "impact_energy_j": 850,
+        "impact_rate_min": 450,
+        "impact_rate_max": 900,
+        "drive_type": "гидравлический"
+      },
+      "notes": "Диапазоны подачи и давления — требования к контуру; крайние значения не доказаны как одновременно достижимые. Не являются готовой картой мощности/л/ч.",
+      "field_sources": {
+        "flow_l_min_min": "SP-S-IMPULSE",
+        "flow_l_min_max": "SP-S-IMPULSE",
+        "pressure_bar_min": "SP-S-IMPULSE",
+        "pressure_bar_max": "SP-S-IMPULSE",
+        "relief_setting_bar": "SP-S-IMPULSE",
+        "impact_energy_j": "SP-S-IMPULSE",
+        "impact_rate_min": "SP-S-IMPULSE",
+        "impact_rate_max": "SP-S-IMPULSE",
+        "drive_type": "SP-S-IMPULSE"
+      }
+    },
+    {
+      "id": "SP-E-IMP150",
+      "type": "equipment",
+      "category": "Гидромолот",
+      "brand": "Impulse",
+      "model": "150 Classic",
+      "variant": "без опционального напорного аккумулятора",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "specs": {
+        "flow_l_min_min": 40,
+        "flow_l_min_max": 80,
+        "pressure_bar_min": 130,
+        "pressure_bar_max": 150,
+        "relief_setting_bar": 180,
+        "impact_energy_j": 1210,
+        "impact_rate_min": 450,
+        "impact_rate_max": 900,
+        "drive_type": "гидравлический"
+      },
+      "notes": "Диапазоны подачи и давления — требования к контуру; крайние значения не доказаны как одновременно достижимые. Не являются готовой картой мощности/л/ч.",
+      "field_sources": {
+        "flow_l_min_min": "SP-S-IMPULSE",
+        "flow_l_min_max": "SP-S-IMPULSE",
+        "pressure_bar_min": "SP-S-IMPULSE",
+        "pressure_bar_max": "SP-S-IMPULSE",
+        "relief_setting_bar": "SP-S-IMPULSE",
+        "impact_energy_j": "SP-S-IMPULSE",
+        "impact_rate_min": "SP-S-IMPULSE",
+        "impact_rate_max": "SP-S-IMPULSE",
+        "drive_type": "SP-S-IMPULSE"
+      }
+    },
+    {
+      "id": "SP-E-KOLIBRI350",
+      "type": "equipment",
+      "category": "Грабли-валкообразователь",
+      "brand": "Ростсельмаш",
+      "model": "KOLIBRI 350",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-KOLIBRI"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 80,
+        "working_width_m": 3.5,
+        "drive_type": "ВОМ"
+      },
+      "notes": "Потребляемая мощность в текущей заводской таблице не опубликована.",
+      "field_sources": {
+        "pto_rpm": "SP-S-KOLIBRI",
+        "rotor_rpm": "SP-S-KOLIBRI",
+        "working_width_m": "SP-S-KOLIBRI",
+        "drive_type": "SP-S-KOLIBRI"
+      }
+    },
+    {
+      "id": "SP-E-KOLIBRI471",
+      "type": "equipment",
+      "category": "Грабли-валкообразователь",
+      "brand": "Ростсельмаш",
+      "model": "KOLIBRI 471",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-KOLIBRI"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "rotor_rpm": 66,
+        "working_width_m": 4.7,
+        "drive_type": "ВОМ"
+      },
+      "notes": "Потребляемая мощность в текущей заводской таблице не опубликована.",
+      "field_sources": {
+        "pto_rpm": "SP-S-KOLIBRI",
+        "rotor_rpm": "SP-S-KOLIBRI",
+        "working_width_m": "SP-S-KOLIBRI",
+        "drive_type": "SP-S-KOLIBRI"
+      }
+    },
+    {
+      "id": "SP-E-TUKAN0",
+      "type": "equipment",
+      "category": "Пресс-подборщик",
+      "brand": "Ростсельмаш",
+      "model": "TUKAN 1600",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "working_width_m": 1.6,
+        "power_consumed_kw_source_text": "20–40 (в источнике строка «не более»)",
+        "drive_type": "ВОМ"
+      },
+      "notes": "Диапазон 20–40 кВт воспроизведён как исходная запись производителя; режимы и однозначный смысл нижней границы не описаны, поэтому не превращён в измеренную карту.",
+      "field_sources": {
+        "pto_rpm": "SP-S-TUKAN",
+        "working_width_m": "SP-S-TUKAN",
+        "power_consumed_kw_source_text": "SP-S-TUKAN",
+        "drive_type": "SP-S-TUKAN"
+      }
+    },
+    {
+      "id": "SP-E-TUKAN1",
+      "type": "equipment",
+      "category": "Пресс-подборщик",
+      "brand": "Ростсельмаш",
+      "model": "TUKAN 1900 LUXE",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "working_width_m": 1.9,
+        "power_consumed_kw_source_text": "20–40 (в источнике строка «не более»)",
+        "drive_type": "ВОМ"
+      },
+      "notes": "Диапазон 20–40 кВт воспроизведён как исходная запись производителя; режимы и однозначный смысл нижней границы не описаны, поэтому не превращён в измеренную карту.",
+      "field_sources": {
+        "pto_rpm": "SP-S-TUKAN",
+        "working_width_m": "SP-S-TUKAN",
+        "power_consumed_kw_source_text": "SP-S-TUKAN",
+        "drive_type": "SP-S-TUKAN"
+      }
+    },
+    {
+      "id": "SP-E-TUKAN2",
+      "type": "equipment",
+      "category": "Пресс-подборщик",
+      "brand": "Ростсельмаш",
+      "model": "TUKAN HP",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "working_width_m": 1.6,
+        "power_consumed_kw_source_text": "20–40 (в источнике строка «не более»)",
+        "drive_type": "ВОМ"
+      },
+      "notes": "Диапазон 20–40 кВт воспроизведён как исходная запись производителя; режимы и однозначный смысл нижней границы не описаны, поэтому не превращён в измеренную карту.",
+      "field_sources": {
+        "pto_rpm": "SP-S-TUKAN",
+        "working_width_m": "SP-S-TUKAN",
+        "power_consumed_kw_source_text": "SP-S-TUKAN",
+        "drive_type": "SP-S-TUKAN"
+      }
+    },
+    {
+      "id": "SP-E-TUKAN3",
+      "type": "equipment",
+      "category": "Пресс-подборщик",
+      "brand": "Ростсельмаш",
+      "model": "TUKAN HP LUXE",
+      "variant": "по текущей заводской карточке",
+      "market": "РФ",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "specs": {
+        "pto_rpm": 540,
+        "working_width_m": 1.9,
+        "power_consumed_kw_source_text": "20–40 (в источнике строка «не более»)",
+        "drive_type": "ВОМ"
+      },
+      "notes": "Диапазон 20–40 кВт воспроизведён как исходная запись производителя; режимы и однозначный смысл нижней границы не описаны, поэтому не превращён в измеренную карту.",
+      "field_sources": {
+        "pto_rpm": "SP-S-TUKAN",
+        "working_width_m": "SP-S-TUKAN",
+        "power_consumed_kw_source_text": "SP-S-TUKAN",
+        "drive_type": "SP-S-TUKAN"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "SP-O-JD1",
+      "machine_id": "SP-M-JD6120M",
+      "equipment_id": null,
+      "name": "Испытание на тормозном стенде ВОМ",
+      "mode": "Максимальная мощность ВОМ, часовой тест",
+      "power_kw": 78.45,
+      "power_basis": "измеренная мощность на ВОМ",
+      "engine_rpm": 1800,
+      "equipment_rpm": 917,
+      "fuel_l_h_min": 22.82,
+      "fuel_l_h_max": 22.82,
+      "fuel_status": "measured",
+      "source_ids": [
+        "SP-S-OECD3059"
+      ],
+      "notes": "Расход всего трактора в указанной стендовой точке; не расход произвольного агрегата."
+    },
+    {
+      "id": "SP-O-JD2",
+      "machine_id": "SP-M-JD6120M",
+      "equipment_id": null,
+      "name": "Испытание на тормозном стенде ВОМ",
+      "mode": "ВОМ при номинальных оборотах ДВС",
+      "power_kw": 73.21,
+      "power_basis": "измеренная мощность на ВОМ",
+      "engine_rpm": 2100,
+      "equipment_rpm": 1070,
+      "fuel_l_h_min": 23.49,
+      "fuel_l_h_max": 23.49,
+      "fuel_status": "measured",
+      "source_ids": [
+        "SP-S-OECD3059"
+      ],
+      "notes": "Расход всего трактора в указанной стендовой точке; не расход произвольного агрегата."
+    },
+    {
+      "id": "SP-O-JD3",
+      "machine_id": "SP-M-JD6120M",
+      "equipment_id": null,
+      "name": "Испытание на тормозном стенде ВОМ",
+      "mode": "Стандартные обороты ВОМ 1000",
+      "power_kw": 76.8,
+      "power_basis": "измеренная мощность на ВОМ",
+      "engine_rpm": 1962,
+      "equipment_rpm": 1000,
+      "fuel_l_h_min": 23.3,
+      "fuel_l_h_max": 23.3,
+      "fuel_status": "measured",
+      "source_ids": [
+        "SP-S-OECD3059"
+      ],
+      "notes": "Расход всего трактора в указанной стендовой точке; не расход произвольного агрегата."
+    },
+    {
+      "id": "SP-O-STRIGE2100",
+      "machine_id": null,
+      "equipment_id": "SP-E-STRIGE2100",
+      "name": "Кошение трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 35,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 35,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-STRIGE2400",
+      "machine_id": null,
+      "equipment_id": "SP-E-STRIGE2400",
+      "name": "Кошение трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 35,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 35,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-STRIGE2800",
+      "machine_id": null,
+      "equipment_id": "SP-E-STRIGE2800",
+      "name": "Кошение трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 50,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 50,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-STRIGE3200",
+      "machine_id": null,
+      "equipment_id": "SP-E-STRIGE3200",
+      "name": "Кошение трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 55,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-STRIGE"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 55,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-SAPSUN2400",
+      "machine_id": null,
+      "equipment_id": "SP-E-SAPSUN2400",
+      "name": "Кошение и кондиционирование трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 46,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-SAPSUN"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 46,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-BERKUT3200",
+      "machine_id": null,
+      "equipment_id": "SP-E-BERKUT3200",
+      "name": "Кошение и плющение трав",
+      "mode": "Паспортный предел потребляемой мощности",
+      "power_kw": 55,
+      "power_basis": "потребляемая мощность, НЕ БОЛЕЕ; верхний предел, а не постоянная нагрузка",
+      "engine_rpm": null,
+      "equipment_rpm": 1000,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-BERKUT"
+      ],
+      "notes": "Для л/ч требуются конкретный трактор, обороты, условия кошения и движение. equipment_rpm — обороты входа ВОМ.",
+      "power_value_type": "upper_bound",
+      "power_kw_max": 55,
+      "power_kw_min": null
+    },
+    {
+      "id": "SP-O-AM211-0",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-0",
+      "name": "Разрушение материала гидромолотом",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-1",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-1",
+      "name": "Бурение",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-2",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-2",
+      "name": "Приготовление бетонной смеси",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-3",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-3",
+      "name": "Копание траншеи",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-4",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-4",
+      "name": "Очистка снега отвалом",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-5",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-5",
+      "name": "Фрезерование и отбрасывание снега",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-AM211-6",
+      "machine_id": "SP-M-AM211-0",
+      "equipment_id": "SP-E-AM211-6",
+      "name": "Подметание",
+      "mode": "Рабочая операция; параметры нагрузки требуют измерения",
+      "power_kw": null,
+      "power_basis": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Расход и мощность не опубликованы; численная оценка не подставлена."
+    },
+    {
+      "id": "SP-O-EQ-IMP100",
+      "machine_id": null,
+      "equipment_id": "SP-E-IMP100",
+      "name": "Разрушение материала",
+      "mode": "В диапазоне допустимой подачи и давления гидролинии",
+      "power_kw": null,
+      "power_basis": null,
+      "power_value_type": "missing",
+      "power_source_text": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "notes": "Мощность и л/ч не опубликованы. Раздельные пределы p и Q не умножены автоматически. Совместимость с конкретной машиной не заявлена."
+    },
+    {
+      "id": "SP-O-EQ-IMP120",
+      "machine_id": null,
+      "equipment_id": "SP-E-IMP120",
+      "name": "Разрушение материала",
+      "mode": "В диапазоне допустимой подачи и давления гидролинии",
+      "power_kw": null,
+      "power_basis": null,
+      "power_value_type": "missing",
+      "power_source_text": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "notes": "Мощность и л/ч не опубликованы. Раздельные пределы p и Q не умножены автоматически. Совместимость с конкретной машиной не заявлена."
+    },
+    {
+      "id": "SP-O-EQ-IMP150",
+      "machine_id": null,
+      "equipment_id": "SP-E-IMP150",
+      "name": "Разрушение материала",
+      "mode": "В диапазоне допустимой подачи и давления гидролинии",
+      "power_kw": null,
+      "power_basis": null,
+      "power_value_type": "missing",
+      "power_source_text": null,
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-IMPULSE"
+      ],
+      "notes": "Мощность и л/ч не опубликованы. Раздельные пределы p и Q не умножены автоматически. Совместимость с конкретной машиной не заявлена."
+    },
+    {
+      "id": "SP-O-EQ-KOLIBRI350",
+      "machine_id": null,
+      "equipment_id": "SP-E-KOLIBRI350",
+      "name": "Сгребание и формирование валка",
+      "mode": "Рабочий режим оборудования",
+      "power_kw": null,
+      "power_basis": null,
+      "power_value_type": "missing",
+      "power_source_text": null,
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-KOLIBRI"
+      ],
+      "notes": "Мощность и л/ч не опубликованы."
+    },
+    {
+      "id": "SP-O-EQ-KOLIBRI471",
+      "machine_id": null,
+      "equipment_id": "SP-E-KOLIBRI471",
+      "name": "Сгребание и формирование валка",
+      "mode": "Рабочий режим оборудования",
+      "power_kw": null,
+      "power_basis": null,
+      "power_value_type": "missing",
+      "power_source_text": null,
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-KOLIBRI"
+      ],
+      "notes": "Мощность и л/ч не опубликованы."
+    },
+    {
+      "id": "SP-O-EQ-TUKAN0",
+      "machine_id": null,
+      "equipment_id": "SP-E-TUKAN0",
+      "name": "Подбор и прессование валка",
+      "mode": "Паспортная запись потребления 20–40 кВт; режимы не детализированы",
+      "power_kw": null,
+      "power_basis": "source_range_ambiguous",
+      "power_value_type": "source_range_ambiguous",
+      "power_source_text": "20–40 (в источнике строка «не более»)",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "notes": "Исходное значение производителя сохранено в карточке; л/ч требуют конкретного трактора и режима."
+    },
+    {
+      "id": "SP-O-EQ-TUKAN1",
+      "machine_id": null,
+      "equipment_id": "SP-E-TUKAN1",
+      "name": "Подбор и прессование валка",
+      "mode": "Паспортная запись потребления 20–40 кВт; режимы не детализированы",
+      "power_kw": null,
+      "power_basis": "source_range_ambiguous",
+      "power_value_type": "source_range_ambiguous",
+      "power_source_text": "20–40 (в источнике строка «не более»)",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "notes": "Исходное значение производителя сохранено в карточке; л/ч требуют конкретного трактора и режима."
+    },
+    {
+      "id": "SP-O-EQ-TUKAN2",
+      "machine_id": null,
+      "equipment_id": "SP-E-TUKAN2",
+      "name": "Подбор и прессование валка",
+      "mode": "Паспортная запись потребления 20–40 кВт; режимы не детализированы",
+      "power_kw": null,
+      "power_basis": "source_range_ambiguous",
+      "power_value_type": "source_range_ambiguous",
+      "power_source_text": "20–40 (в источнике строка «не более»)",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "notes": "Исходное значение производителя сохранено в карточке; л/ч требуют конкретного трактора и режима."
+    },
+    {
+      "id": "SP-O-EQ-TUKAN3",
+      "machine_id": null,
+      "equipment_id": "SP-E-TUKAN3",
+      "name": "Подбор и прессование валка",
+      "mode": "Паспортная запись потребления 20–40 кВт; режимы не детализированы",
+      "power_kw": null,
+      "power_basis": "source_range_ambiguous",
+      "power_value_type": "source_range_ambiguous",
+      "power_source_text": "20–40 (в источнике строка «не более»)",
+      "engine_rpm": null,
+      "equipment_rpm": 540,
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "missing",
+      "source_ids": [
+        "SP-S-TUKAN"
+      ],
+      "notes": "Исходное значение производителя сохранено в карточке; л/ч требуют конкретного трактора и режима."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "SP-R-AM211-0",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-0",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-1",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-1",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-2",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-2",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-3",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-3",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-4",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-4",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-5",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-5",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    },
+    {
+      "id": "SP-R-AM211-6",
+      "from_id": "SP-M-AM211-0",
+      "to_id": "SP-E-AM211-6",
+      "type": "compatible_equipment",
+      "source_ids": [
+        "SP-S-AM211"
+      ],
+      "notes": "Перечислено изготовителем для АМКОДОР 211."
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "review_date": "2026-12-13",
+  "scope": "Проверка опубликованных пар мощности/удельного расхода и арифметики; без полевых замеров",
+  "nominal_count": 23,
+  "upper_bound_count": 14,
+  "operations": [
+    {
+      "machine_id": "TR_MACHINE_041",
+      "brand": "БЕЛАРУС",
+      "model": "1221.2",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 96,
+      "b_g_kwh": 226,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 25.82857142857143,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 134"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_044",
+      "brand": "БЕЛАРУС",
+      "model": "1221.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 100,
+      "b_g_kwh": 249,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.642857142857142,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 136"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_046",
+      "brand": "БЕЛАРУС",
+      "model": "1221.4",
+      "variant": "Двигатель DEUTZ",
+      "P_kw": 104.6,
+      "b_g_kwh": 267,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 33.24785714285714,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 137"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_045",
+      "brand": "БЕЛАРУС",
+      "model": "1221.4",
+      "variant": "Двигатель ММЗ",
+      "P_kw": 100,
+      "b_g_kwh": 250,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.761904761904763,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 137"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_042",
+      "brand": "БЕЛАРУС",
+      "model": "1221В.2",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 96,
+      "b_g_kwh": 226,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 25.82857142857143,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 134"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_043",
+      "brand": "БЕЛАРУС",
+      "model": "1221Т.2",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 96,
+      "b_g_kwh": 226,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 25.82857142857143,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 135"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_047",
+      "brand": "БЕЛАРУС",
+      "model": "1222.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 100,
+      "b_g_kwh": 249,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.642857142857142,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 138"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_048",
+      "brand": "БЕЛАРУС",
+      "model": "1222.4",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 104.6,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 27.395238095238096,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 139"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_050",
+      "brand": "БЕЛАРУС",
+      "model": "1523",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 114,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.857142857142858,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 142"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_052",
+      "brand": "БЕЛАРУС",
+      "model": "1523.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 116,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 30.38095238095238,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 143"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_055",
+      "brand": "БЕЛАРУС",
+      "model": "1523.4",
+      "variant": "Двигатель DEUTZ",
+      "P_kw": 118,
+      "b_g_kwh": 270,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 37.92857142857143,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 144"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_054",
+      "brand": "БЕЛАРУС",
+      "model": "1523.4",
+      "variant": "Двигатель ММЗ",
+      "P_kw": 116,
+      "b_g_kwh": 249,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 34.385714285714286,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 144"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_051",
+      "brand": "БЕЛАРУС",
+      "model": "1523В",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 114,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.857142857142858,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 142"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_053",
+      "brand": "БЕЛАРУС",
+      "model": "1523В.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 116,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 30.38095238095238,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 143"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_056",
+      "brand": "БЕЛАРУС",
+      "model": "1525",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 114,
+      "b_g_kwh": 217,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 29.45,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 145"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_057",
+      "brand": "БЕЛАРУС",
+      "model": "2022.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 156,
+      "b_g_kwh": 249,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 46.24285714285714,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 146"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_058",
+      "brand": "БЕЛАРУС",
+      "model": "2022.4",
+      "variant": "Двигатель ММЗ",
+      "P_kw": 156,
+      "b_g_kwh": 249,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 46.24285714285714,
+      "relation": "eq",
+      "engine_rpm_used": 2100,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 147"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_006",
+      "brand": "БЕЛАРУС",
+      "model": "422",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 36.6,
+      "b_g_kwh": 329,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 14.334999999999999,
+      "relation": "eq",
+      "engine_rpm_used": 3000,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 107"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_008",
+      "brand": "БЕЛАРУС",
+      "model": "510",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 42,
+      "b_g_kwh": 226,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 11.3,
+      "relation": "eq",
+      "engine_rpm_used": 1700,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 110"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_009",
+      "brand": "БЕЛАРУС",
+      "model": "512",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 42,
+      "b_g_kwh": 226,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 11.3,
+      "relation": "eq",
+      "engine_rpm_used": 1700,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 110"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_010",
+      "brand": "БЕЛАРУС",
+      "model": "520",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 46,
+      "b_g_kwh": 229,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 12.540476190476191,
+      "relation": "eq",
+      "engine_rpm_used": 1800,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 110"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_011",
+      "brand": "БЕЛАРУС",
+      "model": "522",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 46,
+      "b_g_kwh": 229,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 12.540476190476191,
+      "relation": "eq",
+      "engine_rpm_used": 1800,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 110"
+      ]
+    },
+    {
+      "machine_id": "TR_MACHINE_027",
+      "brand": "БЕЛАРУС",
+      "model": "922.3",
+      "variant": "Исполнение из заводского каталога",
+      "P_kw": 70,
+      "b_g_kwh": 220,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 18.333333333333332,
+      "relation": "eq",
+      "engine_rpm_used": 1800,
+      "source_urls": [
+        "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf"
+      ],
+      "source_locators": [
+        "Печатная страница 122"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T11-2",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02К2",
+      "P_kw": 131.5,
+      "b_g_kwh": 223,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 34.91011904761905,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t11/"
+      ],
+      "source_locators": [
+        "Технические характеристики, моторная установка и трансмиссия"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T11-0",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02Я2",
+      "P_kw": 141.5,
+      "b_g_kwh": 215,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 36.217261904761905,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t11/"
+      ],
+      "source_locators": [
+        "Технические характеристики, моторная установка и трансмиссия"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T11-1",
+      "brand": "ЧЕТРА",
+      "model": "Т11",
+      "variant": "Т11.02Я5",
+      "P_kw": 144,
+      "b_g_kwh": 207.6,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 35.58857142857143,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t11/"
+      ],
+      "source_locators": [
+        "Технические характеристики, моторная установка и трансмиссия"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T15-0",
+      "brand": "ЧЕТРА",
+      "model": "Т15",
+      "variant": "Т15.02Я2",
+      "P_kw": 171,
+      "b_g_kwh": 215,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 43.767857142857146,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t15/"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T15-1",
+      "brand": "ЧЕТРА",
+      "model": "Т15",
+      "variant": "Т15.02Я2М",
+      "P_kw": 171,
+      "b_g_kwh": 215,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 43.767857142857146,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t15/"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T25-1",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02К2",
+      "P_kw": 317,
+      "b_g_kwh": 214.4,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 80.91047619047619,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t25/"
+      ],
+      "source_locators": [
+        "Таблица технических характеристик; есть расхождение с краткой карточкой"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T25-3",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02К2М",
+      "P_kw": 317,
+      "b_g_kwh": 214.4,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 80.91047619047619,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t25/"
+      ],
+      "source_locators": [
+        "Таблица технических характеристик; есть расхождение с краткой карточкой"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T25-0",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02Я2",
+      "P_kw": 298,
+      "b_g_kwh": 236.5,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 83.90119047619048,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t25/"
+      ],
+      "source_locators": [
+        "Таблица технических характеристик; есть расхождение с краткой карточкой"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T25-2",
+      "brand": "ЧЕТРА",
+      "model": "Т25",
+      "variant": "Т25.02Я2М",
+      "P_kw": 298,
+      "b_g_kwh": 236.5,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 83.90119047619048,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t25/"
+      ],
+      "source_locators": [
+        "Таблица технических характеристик; есть расхождение с краткой карточкой"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T30-1",
+      "brand": "ЧЕТРА",
+      "model": "Т30",
+      "variant": "Т30.03К2",
+      "P_kw": 323,
+      "b_g_kwh": 210.8,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 81.05761904761906,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://service-im.ru/catalog/new/buldozers/chetra-t30"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T30-0",
+      "brand": "ЧЕТРА",
+      "model": "Т30",
+      "variant": "Т30.03Т2",
+      "P_kw": 327,
+      "b_g_kwh": 224.6,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 87.43357142857143,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://service-im.ru/catalog/new/buldozers/chetra-t30"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T9-2",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01W2",
+      "P_kw": 120,
+      "b_g_kwh": 237,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 33.857142857142854,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t9/"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T9-1",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01К2",
+      "P_kw": 108,
+      "b_g_kwh": 225,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 28.928571428571427,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t9/"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    },
+    {
+      "machine_id": "SP-M-T9-0",
+      "brand": "ЧЕТРА",
+      "model": "Т9",
+      "variant": "Т9.01Я2",
+      "P_kw": 110,
+      "b_g_kwh": 238,
+      "rho_assumed_kg_l": 0.84,
+      "q_l_h": 31.166666666666668,
+      "relation": "le",
+      "engine_rpm_used": null,
+      "source_urls": [
+        "https://www.chetra.ru/catalog/buldozers/chetra-t9/"
+      ],
+      "source_locators": [
+        "Таблица моторной установки и трансмиссии"
+      ]
+    }
+  ],
+  "primary_sources_reopened": [
+    "https://static.agroinform.hu/data/forum/documents/agroinform_20180508221726_belarus_termekcsalad_katalogus_eng.pdf",
+    "https://www.chetra.ru/catalog/buldozers/chetra-t9/",
+    "https://www.chetra.ru/catalog/buldozers/chetra-t11/",
+    "https://www.chetra.ru/catalog/buldozers/chetra-t15/",
+    "https://www.chetra.ru/catalog/buldozers/chetra-t25/",
+    "https://service-im.ru/catalog/new/buldozers/chetra-t30"
+  ]
+}

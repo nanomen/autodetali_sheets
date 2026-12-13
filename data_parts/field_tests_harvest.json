@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "assembled": "2026-12-13",
+    "scope": "Проверенные испытания КДН-210 и два снегоочистителя",
+    "fuel_note": "Расчёт2017 использует фактические показатели испытаний, но л/ч и плотность — расчётные, не прямое измерение объёмного расхода"
+  },
+  "sources": [
+    {
+      "id": "FTS001",
+      "title": "КДН-210. Протокол испытаний №01-33-17 (6240072)",
+      "url": "https://sistemamis.ru/protocols/2017/al3317.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "document_date": "2017-10-25",
+      "locator": "PDF стр.2–3; эксплуатационные показатели стр.3",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn133791846view0"
+      ]
+    },
+    {
+      "id": "FTS002",
+      "title": "КДН-210. Протокол испытаний №09-32-20 (6240432)",
+      "url": "https://sistemamis.ru/protocols/2020/pd3220.pdf",
+      "publisher": "ФГБУ «Подольская МИС»",
+      "document_date": "2020-11-05",
+      "locator": "PDF стр.2: мощность20кВт; стр.3: трактор МТЗ-82.1",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn133791846view1"
+      ]
+    },
+    {
+      "id": "FTS003",
+      "title": "Навесная снегоуборочная машина СУ-2.1 — заводская листовка",
+      "url": "https://pmzavod.ru/wp-content/uploads/2025/07/su-2.1.pdf",
+      "publisher": "ООО «Механический завод», Переволоцкий",
+      "document_date": null,
+      "locator": "PDF стр.1, технические характеристики и совместимость",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog",
+      "web_refs": [
+        "turn223897438view0"
+      ],
+      "notes": "2025/07 — путь размещения файла, дата редакции на листовке отсутствует."
+    },
+    {
+      "id": "FTS004",
+      "title": "СШР-210 Snegir. Руководство по эксплуатации и каталог деталей, версия2",
+      "url": "https://kametex.kz/wa-data/public/site/pages/246/advancedparams/RukovodstvopoekspluatatsiiikatalogdetaleySSHR_210_2versiya_.pdf",
+      "publisher": "КЛЕВЕР; заводское руководство размещено у Kametex",
+      "document_date": null,
+      "locator": "PDF стр.5–6: агрегатирование и технические данные",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_manual",
+      "web_refs": [
+        "turn745105895view0"
+      ],
+      "notes": "Основной PDF tehpol.com оказался недоступен; используется первичное заводское РЭ в открытом зеркале. Данные редакций не смешаны."
+    }
+  ],
+  "entities": [
+    {
+      "id": "FTE001",
+      "type": "equipment",
+      "category": "косилка дисковая навесная",
+      "brand": "Бобруйскагромаш",
+      "model": "КДН-210",
+      "variant": "Испытанный образец; Алтайская МИС,2017",
+      "market": "РФ",
+      "source_ids": [
+        "FTS001"
+      ],
+      "specs": {
+        "test_year": 2017,
+        "working_width_m": 1.85,
+        "design_width_m": 2.1,
+        "mass_kg": 540,
+        "compatible_tractor_class": "1,4",
+        "test_speed_km_h": 9.46,
+        "shift_productivity_ha_h": 1.45,
+        "shift_fuel_kg_ha": 4.38,
+        "tested_tractor_model": null,
+        "power_consumed_kw": null
+      },
+      "notes": "Конкретный трактор в опубликованном протоколе не назван. Расход относится к испытанному машинно-тракторному агрегату за сменное время, а не к косилке отдельно.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 8,
+      "field_sources": {
+        "test_year": "FTS001",
+        "working_width_m": "FTS001",
+        "design_width_m": "FTS001",
+        "mass_kg": "FTS001",
+        "compatible_tractor_class": "FTS001",
+        "test_speed_km_h": "FTS001",
+        "shift_productivity_ha_h": "FTS001",
+        "shift_fuel_kg_ha": "FTS001"
+      }
+    },
+    {
+      "id": "FTE002",
+      "type": "equipment",
+      "category": "косилка дисковая навесная",
+      "brand": "Бобруйскагромаш",
+      "model": "КДН-210",
+      "variant": "Испытанный образец; Подольская МИС,2020",
+      "market": "РФ",
+      "source_ids": [
+        "FTS002"
+      ],
+      "specs": {
+        "test_year": 2020,
+        "working_width_m": 2.05,
+        "mass_kg": 540,
+        "compatible_tractor_class": "0,9–1,4",
+        "tested_tractor_model": "МТЗ-82.1",
+        "power_consumed_kw": 20,
+        "power_basis": "Потребляемая мощность из протокола испытаний; точка измерения и метод в кратком протоколе не уточнены",
+        "test_crop": "Многолетние злаковые травы первого укоса",
+        "test_yield_t_ha": 14.8,
+        "test_speed_km_h": 7.59
+      },
+      "notes": "Отдельная редакция/испытание; параметры2017 сюда не переносить. Расход2,2кг/га и производительность2,0га/ч основного времени не использованы для расчёта л/ч: условия источника внутренне расходятся.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 10,
+      "field_sources": {
+        "test_year": "FTS002",
+        "working_width_m": "FTS002",
+        "mass_kg": "FTS002",
+        "compatible_tractor_class": "FTS002",
+        "tested_tractor_model": "FTS002",
+        "power_consumed_kw": "FTS002",
+        "power_basis": "FTS002",
+        "test_crop": "FTS002",
+        "test_yield_t_ha": "FTS002",
+        "test_speed_km_h": "FTS002"
+      }
+    },
+    {
+      "id": "FTE003",
+      "type": "machine",
+      "category": "трактор; испытательная комплектация",
+      "brand": "МТЗ",
+      "model": "82.1",
+      "variant": "Агрегат испытаний КДН-210, Подольская МИС2020",
+      "market": "РФ",
+      "source_ids": [
+        "FTS002"
+      ],
+      "specs": {
+        "test_year": 2020,
+        "engine_model": null,
+        "transmission_model": null
+      },
+      "notes": "Идентификация испытательного агрегата по протоколу. Двигатель, комплектация КПП и серийный номер не опубликованы; не подменять характеристиками современного82.1.",
+      "detail_level": "model_index",
+      "known_spec_fields": 1,
+      "field_sources": {
+        "test_year": "FTS002"
+      }
+    },
+    {
+      "id": "FTE004",
+      "type": "equipment",
+      "category": "снегоуборочная навесная машина",
+      "brand": "ПМЗ / ООО «Механический завод»",
+      "model": "СУ-2.1",
+      "variant": "Листовка по указанному URL; дата редакции не обозначена",
+      "market": "РФ",
+      "source_ids": [
+        "FTS003"
+      ],
+      "specs": {
+        "working_width_m": 2.1,
+        "capacity_t_h_source": 800,
+        "throw_distance_m_max": 25,
+        "working_speed_km_h_min": 1.9,
+        "working_speed_km_h_max": 7,
+        "rotor_rpm": 540,
+        "snow_layer_height_m_max": 1,
+        "mass_kg": 905,
+        "mass_with_mount_and_front_pto_kg": 1270,
+        "compatible_tractors": [
+          "BELARUS-80",
+          "BELARUS-82",
+          "BELARUS-92",
+          "BELARUS-952",
+          "BELARUS-1025"
+        ],
+        "required_mount": "НУ-2",
+        "required_front_pto": "ПВОМ-8",
+        "power_consumed_kw": null
+      },
+      "notes": "540об/мин в листовке относится к фрезе-ротору. Потребляемая мощность и л/ч не опубликованы. Показатель800т/ч не переносить на другие редакции без паспорта.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 12,
+      "field_sources": {
+        "working_width_m": "FTS003",
+        "capacity_t_h_source": "FTS003",
+        "throw_distance_m_max": "FTS003",
+        "working_speed_km_h_min": "FTS003",
+        "working_speed_km_h_max": "FTS003",
+        "rotor_rpm": "FTS003",
+        "snow_layer_height_m_max": "FTS003",
+        "mass_kg": "FTS003",
+        "mass_with_mount_and_front_pto_kg": "FTS003",
+        "compatible_tractors": "FTS003",
+        "required_mount": "FTS003",
+        "required_front_pto": "FTS003"
+      }
+    },
+    {
+      "id": "FTE005",
+      "type": "equipment",
+      "category": "снегоочиститель шнековый роторный",
+      "brand": "КЛЕВЕР",
+      "model": "СШР-210 Snegir",
+      "variant": "Руководство по эксплуатации, версия2",
+      "market": "РФ",
+      "source_ids": [
+        "FTS004"
+      ],
+      "specs": {
+        "working_width_m": 2.133,
+        "snow_layer_height_m_max": 0.762,
+        "throw_distance_m_min": 15,
+        "throw_distance_m_max": 25,
+        "mass_kg_max": 400,
+        "drive_type": "От ВОМ трактора; управление снегоотбрасывателем от гидросистемы",
+        "pto_rpm": 540,
+        "required_tractor_power_hp_min": 60,
+        "required_tractor_power_hp_max": 90,
+        "power_requirement_basis": "Требование к мощности агрегатируемого трактора, не потребление оборудования",
+        "working_speed_km_h_min": 0.3,
+        "working_speed_km_h_max": 6,
+        "power_consumed_kw": null
+      },
+      "notes": "60–90л.с. — диапазон мощности подходящего трактора. Он не определяет фактически отбираемую мощность или расход топлива. Использованы только значения заводского РЭ, без смешивания с каталогом с массой385кг.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 12,
+      "field_sources": {
+        "working_width_m": "FTS004",
+        "snow_layer_height_m_max": "FTS004",
+        "throw_distance_m_min": "FTS004",
+        "throw_distance_m_max": "FTS004",
+        "mass_kg_max": "FTS004",
+        "drive_type": "FTS004",
+        "pto_rpm": "FTS004",
+        "required_tractor_power_hp_min": "FTS004",
+        "required_tractor_power_hp_max": "FTS004",
+        "power_requirement_basis": "FTS004",
+        "working_speed_km_h_min": "FTS004",
+        "working_speed_km_h_max": "FTS004"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "FTO001",
+      "machine_id": null,
+      "equipment_id": "FTE001",
+      "name": "Кошение сеяных бобовых трав с укладкой массы в прокос",
+      "mode": "Испытание 2017 года; среднее за час сменного времени; рабочая скорость 9,46 км/ч",
+      "power_kw": null,
+      "power_basis": "not_reported",
+      "fuel_l_h_min": 7.560714285714286,
+      "fuel_l_h_max": 7.560714285714286,
+      "fuel_l_h": 7.560714285714286,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчётная точка из испытанного расхода и производительности; час сменного времени",
+      "fuel_scope": "Полный машинно-тракторный агрегат; модель трактора неизвестна",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "shift_hour",
+      "source_ids": [
+        "FTS001"
+      ],
+      "raw_inputs": {
+        "fuel_mass_per_area": {
+          "value": 4.38,
+          "unit": "kg/ha",
+          "time_basis": "shift_time",
+          "source_id": "FTS001"
+        },
+        "area_productivity": {
+          "value": 1.45,
+          "unit": "ha/h",
+          "time_basis": "shift_time",
+          "source_id": "FTS001"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "origin": "Явно принятое расчётное допущение; плотность в протоколе не измерена и не указана"
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=(fuel_kg_ha*productivity_ha_h)/density_kg_l",
+        "fuel_mass_kg_h": 6.351,
+        "unrounded_fuel_l_h": 7.560714285714286,
+        "display_fuel_l_h": 7.56
+      },
+      "notes": "Это одна расчётная точка, а не диапазон или паспортная норма. min=max используются только для совместимости со схемой. Не считать мгновенным расходом во время резания. Не назначать значение конкретному трактору. Исходные удельный расход и производительность имеют одну временную базу — сменное время. Пересчёт: 4,38 кг/га × 1,45 га/ч = 6,351 кг/ч; при принятой плотности 0,84 кг/л — 7,56 л/ч.",
+      "fuel_time_basis": "Средний расход за час сменного времени"
+    },
+    {
+      "id": "FTO002",
+      "machine_id": "FTE003",
+      "equipment_id": "FTE002",
+      "name": "Кошение многолетних злаковых трав",
+      "mode": "Испытание2020; урожайность14,8т/га; скорость7,59км/ч",
+      "power_kw": 20,
+      "power_basis": "reported_consumed_power_in_test_report",
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "excluded_due_to_source_inconsistency",
+      "source_ids": [
+        "FTS002"
+      ],
+      "notes": "Мощность20кВт указана непосредственно. Не использован расход2020 для л/ч: ширина2,05м и скорость7,59км/ч дают теоретически1,556га/ч, тогда как документ указывает2,0га/ч основного времени. Кроме того временная база расхода2,2кг/га отдельно не уточнена. Требуется полный протокол/пояснение МИС.",
+      "excluded_observations": {
+        "fuel_mass_kg_ha": 2.2,
+        "main_time_productivity_ha_h": 2,
+        "calculated_geometric_capacity_ha_h": 1.5559499999999997
+      }
+    },
+    {
+      "id": "FTO003",
+      "machine_id": null,
+      "equipment_id": "FTE004",
+      "name": "Очистка территории от снега и отбрасывание",
+      "mode": "СУ-2.1; условия снега не заданы",
+      "power_kw": null,
+      "power_basis": "not_published",
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "not_published",
+      "source_ids": [
+        "FTS003"
+      ],
+      "notes": "Требуется нагрузочная характеристика или испытание с известным трактором и условиями снега."
+    },
+    {
+      "id": "FTO004",
+      "machine_id": null,
+      "equipment_id": "FTE005",
+      "name": "Шнекороторная уборка снега",
+      "mode": "СШР-210; ВОМ540об/мин",
+      "power_kw": null,
+      "power_basis": "not_published",
+      "fuel_l_h_min": null,
+      "fuel_l_h_max": null,
+      "fuel_status": "not_published",
+      "source_ids": [
+        "FTS004"
+      ],
+      "notes": "Требование60–90л.с. к трактору сохранено в характеристиках агрегатирования и не перенесено в потребляемую мощность."
+    }
+  ],
+  "relationships": [
+    {
+      "from_id": "FTE003",
+      "to_id": "FTE002",
+      "type": "tested_with",
+      "source_ids": [
+        "FTS002"
+      ],
+      "notes": "ТракторМТЗ-82.1 прямо указан в протоколе2020; точная силовая линия не названа."
+    }
+  ],
+  "crawl_targets": [
+    {
+      "url": "https://tehpol.com/upload/iblock/087/0875033f680259c88623b027f6ef1c4c.pdf",
+      "purpose": "Проверка иной каталожной редакции СШР; при открытии недоступен. Не использован для технических полей."
+    }
+  ]
+}

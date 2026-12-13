@@ -1,0 +1,227 @@
+{
+  "tested_at": "2026-12-13",
+  "engine": "Node.js v24.24.0 / vm / minimal mock DOM",
+  "entry": "catalog.html",
+  "html_sha256": "3463d748558ac5af5654a5b22af953b30e5a6e227527f6aecaa08e05e3b52da7",
+  "browser_verification": false,
+  "browser_verification_reason": "Chromium executable is unavailable; Playwright browser launch could not run. These are JavaScript and generated-markup checks only.",
+  "scope": [
+    "Execute the inline application JavaScript against embedded JSON",
+    "Exercise input/click/change handlers and inspect generated markup",
+    "Check arithmetic, filtering, details, escaping, import and export"
+  ],
+  "not_verified": [
+    "Browser HTML parsing and DOM behavior beyond the mock",
+    "CSS, responsive layout, scrolling and visual appearance",
+    "Actual file:// behavior, downloads and native file picker in a browser",
+    "Browser network requests or browser-specific security behavior"
+  ],
+  "entities": 595,
+  "source_records": 152,
+  "operation_records": 400,
+  "numeric_fuel_modes": 353,
+  "passed": 43,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "JavaScript syntax and startup",
+      "status": "passed",
+      "detail": "1 executable script(s), startup completed"
+    },
+    {
+      "name": "Embedded JSON equals catalog.json",
+      "status": "passed"
+    },
+    {
+      "name": "Initial RF catalog rendering and statistics",
+      "status": "passed",
+      "detail": {
+        "visible": 593,
+        "total": 595
+      }
+    },
+    {
+      "name": "Initial operation and source rendering",
+      "status": "passed",
+      "detail": {
+        "operations": 400,
+        "sources": 152
+      }
+    },
+    {
+      "name": "Quality table renders declared groups with counts matching data",
+      "status": "passed",
+      "detail": "18 completeness groups"
+    },
+    {
+      "name": "All source URLs are HTTP(S) with host and safe rendered targets",
+      "status": "passed"
+    },
+    {
+      "name": "Search 82.1 via input event and open/close detail",
+      "status": "passed"
+    },
+    {
+      "name": "Non-matching search renders empty-state text",
+      "status": "passed"
+    },
+    {
+      "name": "RF filter includes and excludes international reference",
+      "status": "passed",
+      "detail": [
+        "SP-M-JD6120M",
+        "RT_PC210LC11"
+      ]
+    },
+    {
+      "name": "Equipment type and consumed-power filters",
+      "status": "passed",
+      "detail": {
+        "equipment": 43,
+        "withPower": 19
+      }
+    },
+    {
+      "name": "Fuel filter selects only referenced numeric modes",
+      "status": "passed"
+    },
+    {
+      "name": "Brand/category filters use exact selected values",
+      "status": "passed"
+    },
+    {
+      "name": "Basic-card filter and reset preserve classification",
+      "status": "passed",
+      "detail": "92 basic cards"
+    },
+    {
+      "name": "PTO arrays render both numeric speeds in detail",
+      "status": "passed"
+    },
+    {
+      "name": "Upper-bound equipment power has ≤ in catalog",
+      "status": "passed"
+    },
+    {
+      "name": "Upper-bound power retained in operation table and detail",
+      "status": "passed"
+    },
+    {
+      "name": "Numeric-fuel operation filter and measured values",
+      "status": "passed",
+      "detail": 353
+    },
+    {
+      "name": "Source search OECD",
+      "status": "passed"
+    },
+    {
+      "name": "Tabs change active panel by click event",
+      "status": "passed"
+    },
+    {
+      "name": "Quality tab activates and displays checks",
+      "status": "passed"
+    },
+    {
+      "name": "Calculator matches independent arithmetic in both scenarios",
+      "status": "passed",
+      "detail": {
+        "a": 7.133458646616542,
+        "b": 17.46031746031746,
+        "displayedA": "7,13",
+        "displayedB": "17,46"
+      }
+    },
+    {
+      "name": "Changing scenario A does not change scenario B",
+      "status": "passed"
+    },
+    {
+      "name": "Zero external load requests measurement, does not claim zero fuel",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid efficiency, negative power, missing and invalid inputs rejected",
+      "status": "passed"
+    },
+    {
+      "name": "JSON export serializes current complete dataset",
+      "status": "passed"
+    },
+    {
+      "name": "CSV export respects current selection and includes sources",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed JSON rejected without replacing dataset",
+      "status": "passed"
+    },
+    {
+      "name": "Import rejects incomplete schema, duplicate IDs and dangling entity source",
+      "status": "passed"
+    },
+    {
+      "name": "Import rejects non-HTTP source URL and dangling operation entity",
+      "status": "passed"
+    },
+    {
+      "name": "Non-string source URL is rejected without corrupting active dataset",
+      "status": "passed"
+    },
+    {
+      "name": "Non-array relationships are rejected without replacing active dataset",
+      "status": "passed"
+    },
+    {
+      "name": "Import rejects files larger than 40 MB",
+      "status": "passed"
+    },
+    {
+      "name": "Valid JSON import refreshes catalog, indices, sources and counts",
+      "status": "passed"
+    },
+    {
+      "name": "Imported text and URL attributes are safely escaped in markup",
+      "status": "passed"
+    },
+    {
+      "name": "Imported quality metadata cannot inject unescaped HTML",
+      "status": "passed"
+    },
+    {
+      "name": "CSV cells starting with formula characters are guarded",
+      "status": "passed"
+    },
+    {
+      "name": "Restore original data after import tests",
+      "status": "passed"
+    },
+    {
+      "name": "Approximate fuel values visibly retain a warning in every operation row",
+      "status": "passed"
+    },
+    {
+      "name": "Fuel upper bounds remain upper bounds instead of measured points",
+      "status": "passed"
+    },
+    {
+      "name": "Fuel status filters keep measured, calculated, estimated and normative separate",
+      "status": "passed"
+    },
+    {
+      "name": "Catalog shows fuel and can hide archived normative cards",
+      "status": "passed"
+    },
+    {
+      "name": "Fuel CSV export carries precision warning, time basis and source",
+      "status": "passed"
+    },
+    {
+      "name": "No JS-level network request or external script/style dependency",
+      "status": "passed"
+    }
+  ],
+  "unexpected_js_network_calls": [],
+  "console_messages": []
+}

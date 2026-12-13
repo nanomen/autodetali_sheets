@@ -1,0 +1,1733 @@
+{
+  "sources": [
+    {
+      "id": "RT_KAMAZ_EXPORT",
+      "title": "KAMAZ Trucks and Buses. Таблица двигателей",
+      "url": "https://www.kamazexport.com/download/kamaz-trucks-catalog.pdf#page=16",
+      "publisher": "KAMAZ Foreign Trade Company",
+      "document_date": null,
+      "locator": "PDF, стр. 16; таблица Nominal power / Peak torque",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_catalog",
+      "notes": "Архивная экспортная спецификация. Параметры нельзя автоматически переносить на все исполнения для РФ. Значения мощности и момента сохраняются по этой редакции."
+    },
+    {
+      "id": "RT_YAMZ536",
+      "title": "ЯМЗ-536, комплект 536.1000186. Технические характеристики",
+      "url": "https://ymzmarket.ru/catalog/dvigateli-yamz-530/536-1000186-dvigatel-s-oborudovaniem-kompl-dlya-zapasnykh-chastey/",
+      "publisher": "Официальный магазин ЯМЗ",
+      "source_kind": "manufacturer_catalog",
+      "accessed": "2026-12-13",
+      "document_date": null,
+      "locator": "Таблица характеристик ЯМЗ-536"
+    },
+    {
+      "id": "RT_KOMATSU",
+      "title": "Komatsu PC210/LC-11, Australia & New Zealand specifications",
+      "url": "https://www.komatsu.com/content/dam/komatsu/websites/oceania/documents/brochures/excavators/pc210lc-11.pdf",
+      "publisher": "Komatsu",
+      "source_kind": "manufacturer_catalog",
+      "document_date": null,
+      "accessed": "2026-12-13",
+      "locator": "PDF стр. 16; модификация EPA Tier 4 Final для Австралии и Новой Зеландии"
+    }
+  ],
+  "entities": [
+    {
+      "id": "RT_KM_001",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.31-240",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 10.857,
+        "power_kw": 176,
+        "power_hp_source": 240,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 932,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_002",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.30-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 10.857,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 1079,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_003",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.55-300",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 11.762,
+        "power_kw": 221,
+        "power_hp_source": 300,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 1177,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_004",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.51-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 1275,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_005",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.50-360",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 11.762,
+        "power_kw": 265,
+        "power_hp_source": 360,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 1470,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_006",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.35-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 2200,
+        "torque_nm": 1570,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_007",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.37-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-2 / EC-3",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1766,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_008",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.65-240",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 176,
+        "power_hp_source": 240,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 981,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_009",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.62-280",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 206,
+        "power_hp_source": 280,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1177,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_010",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.61-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1373,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_011",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.60-360",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 265,
+        "power_hp_source": 360,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1570,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_012",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.63-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1766,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_013",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.64-420",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-3",
+        "displacement_l": 11.762,
+        "power_kw": 309,
+        "power_hp_source": 420,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1864,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_014",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.652-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1128,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_015",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.622-280",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 206,
+        "power_hp_source": 280,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1177,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_016",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.662-300",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 221,
+        "power_hp_source": 300,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1275,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_017",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.612-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1373,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_018",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.602-360",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 265,
+        "power_hp_source": 360,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1570,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_019",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.632-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1766,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_020",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.642-420",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "EC-4",
+        "displacement_l": 11.762,
+        "power_kw": 309,
+        "power_hp_source": 420,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1864,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_021",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.70-280",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 206,
+        "power_hp_source": 280,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1177,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_022",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.71-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1373,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_023",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.72-360",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 265,
+        "power_hp_source": 360,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1570,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_024",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.73-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1766,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_025",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.74-420",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 309,
+        "power_hp_source": 420,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1864,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_026",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.705-300",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 221,
+        "power_hp_source": 300,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1177,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Не является подтверждением установленного двигателя конкретного шасси. Для 740.705-300 в ОТТС 2022 встречается иной момент: 1275 Н·м. Версии сохранены раздельно."
+    },
+    {
+      "id": "RT_KM_027",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.715-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1373,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_028",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.725-360",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 265,
+        "power_hp_source": 360,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1570,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_029",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.735-400",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 294,
+        "power_hp_source": 400,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1766,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_030",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.745-420",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 309,
+        "power_hp_source": 420,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 1864,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KM_031",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "КАМАЗ",
+      "model": "740.755-440",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 324,
+        "power_hp_source": 440,
+        "power_hp_source_unit": "hp, обозначение в каталоге",
+        "power_basis": "Номинальная по экспортному каталогу",
+        "rated_rpm": 1900,
+        "torque_nm": 2060,
+        "torque_rpm": 1300
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "power_hp_source_unit": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Характеристики из одной редакции каталога. Л.с. из источника и пересчёт кВт отображаются отдельно."
+    },
+    {
+      "id": "RT_KG_001",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.60-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1079,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_002",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.61-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 932,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_003",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.62-300",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 221,
+        "power_hp_source": 300,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1226,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_004",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.63-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-4",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1373,
+        "torque_rpm": 1400
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_005",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.90-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1079,
+        "torque_rpm": 1500
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_006",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.91-260",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 191,
+        "power_hp_source": 260,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 932,
+        "torque_rpm": 1500
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_007",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.92-300",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 221,
+        "power_hp_source": 300,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1226,
+        "torque_rpm": 1500
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_KG_008",
+      "type": "engine",
+      "category": "Газовые двигатели",
+      "brand": "КАМАЗ",
+      "model": "820.93-320",
+      "variant": "Архивная экспортная спецификация",
+      "market": "РФ / экспортное исполнение",
+      "source_ids": [
+        "RT_KAMAZ_EXPORT"
+      ],
+      "specs": {
+        "fuel": "Природный газ",
+        "cylinders": 8,
+        "cylinder_layout": "V8",
+        "emission_class": "Euro-5",
+        "displacement_l": 11.762,
+        "power_kw": 235,
+        "power_hp_source": 320,
+        "rated_rpm": 2200,
+        "power_basis": "Номинальная по экспортному каталогу",
+        "torque_nm": 1373,
+        "torque_rpm": 1500
+      },
+      "field_sources": {
+        "fuel": "RT_KAMAZ_EXPORT",
+        "cylinders": "RT_KAMAZ_EXPORT",
+        "cylinder_layout": "RT_KAMAZ_EXPORT",
+        "emission_class": "RT_KAMAZ_EXPORT",
+        "displacement_l": "RT_KAMAZ_EXPORT",
+        "power_kw": "RT_KAMAZ_EXPORT",
+        "power_hp_source": "RT_KAMAZ_EXPORT",
+        "rated_rpm": "RT_KAMAZ_EXPORT",
+        "power_basis": "RT_KAMAZ_EXPORT",
+        "torque_nm": "RT_KAMAZ_EXPORT",
+        "torque_rpm": "RT_KAMAZ_EXPORT"
+      },
+      "notes": "Газовый двигатель: дизельный расчёт л/ч не применим. Расход газа требует отдельной единицы и условий приведения."
+    },
+    {
+      "id": "RT_YMZ536",
+      "type": "engine",
+      "category": "Дизельные двигатели",
+      "brand": "ЯМЗ",
+      "model": "536",
+      "variant": "Комплект 536.1000186",
+      "market": "РФ",
+      "source_ids": [
+        "RT_YAMZ536"
+      ],
+      "specs": {
+        "fuel": "Дизель",
+        "displacement_l": 6.65,
+        "power_kw": 229,
+        "power_hp_source": 312,
+        "power_basis": "Номинальная брутто",
+        "net_power_kw": 228,
+        "net_power_hp_source": 310,
+        "net_power_standard": "Правила ООН №85",
+        "rated_rpm": 2300,
+        "torque_nm": 1226,
+        "torque_rpm_min": 1300,
+        "torque_rpm_max": 1600,
+        "bsfc_min_g_kwh": 197,
+        "emission_class": "Euro-4"
+      },
+      "field_sources": {
+        "fuel": "RT_YAMZ536",
+        "displacement_l": "RT_YAMZ536",
+        "power_kw": "RT_YAMZ536",
+        "power_hp_source": "RT_YAMZ536",
+        "power_basis": "RT_YAMZ536",
+        "net_power_kw": "RT_YAMZ536",
+        "net_power_hp_source": "RT_YAMZ536",
+        "net_power_standard": "RT_YAMZ536",
+        "rated_rpm": "RT_YAMZ536",
+        "torque_nm": "RT_YAMZ536",
+        "torque_rpm_min": "RT_YAMZ536",
+        "torque_rpm_max": "RT_YAMZ536",
+        "bsfc_min_g_kwh": "RT_YAMZ536",
+        "emission_class": "RT_YAMZ536"
+      },
+      "notes": "Минимальный удельный расход не является расходом на любой нагрузке. Брутто и полезная мощность сохранены раздельно."
+    },
+    {
+      "id": "RT_PC210LC11",
+      "type": "machine",
+      "category": "Гусеничные экскаваторы",
+      "brand": "Komatsu",
+      "model": "PC210LC-11",
+      "variant": "Австралия / Новая Зеландия, Tier 4 Final",
+      "market": "Международный справочный пример",
+      "source_ids": [
+        "RT_KOMATSU"
+      ],
+      "specs": {
+        "engine_model": "Komatsu SAA6D107E-3",
+        "displacement_l": 6.69,
+        "power_kw": 122.8,
+        "power_hp_source": 165,
+        "power_hp_source_unit": "механическая hp",
+        "power_basis": "Net, ISO 9249 / SAE J1349",
+        "rated_rpm": 2000,
+        "power_fan_max_kw": 118.6,
+        "transmission_type": "Гидростатический ход",
+        "travel_speed_km_h": [
+          3.0,
+          4.1,
+          5.5
+        ],
+        "pump_flow_max_l_min": 490,
+        "hydraulic_relief_pressure_mpa": 37.3,
+        "fuel": "Дизель",
+        "emission_class": "EPA Tier 4 Final"
+      },
+      "field_sources": {
+        "engine_model": "RT_KOMATSU",
+        "displacement_l": "RT_KOMATSU",
+        "power_kw": "RT_KOMATSU",
+        "power_hp_source": "RT_KOMATSU",
+        "power_hp_source_unit": "RT_KOMATSU",
+        "power_basis": "RT_KOMATSU",
+        "rated_rpm": "RT_KOMATSU",
+        "power_fan_max_kw": "RT_KOMATSU",
+        "transmission_type": "RT_KOMATSU",
+        "travel_speed_km_h": "RT_KOMATSU",
+        "pump_flow_max_l_min": "RT_KOMATSU",
+        "hydraulic_relief_pressure_mpa": "RT_KOMATSU",
+        "fuel": "RT_KOMATSU",
+        "emission_class": "RT_KOMATSU"
+      },
+      "notes": "Исключён из режима «РФ». Показывает различие региональных исполнений. Нельзя перемножать максимальный поток 490 л/мин и давление 37,3 МПа как одновременный рабочий режим."
+    }
+  ],
+  "operations": [],
+  "relationships": [],
+  "crawl_targets": [
+    {
+      "url": "https://www.kamazexport.com/download/kamaz-trucks-catalog.pdf#page=16",
+      "publisher": "KAMAZ Foreign Trade Company",
+      "status": "extracted"
+    },
+    {
+      "url": "https://ymzmarket.ru/catalog/dvigateli-yamz-530/536-1000186-dvigatel-s-oborudovaniem-kompl-dlya-zapasnykh-chastey/",
+      "publisher": "Официальный магазин ЯМЗ",
+      "status": "extracted"
+    },
+    {
+      "url": "https://www.komatsu.com/content/dam/komatsu/websites/oceania/documents/brochures/excavators/pc210lc-11.pdf",
+      "publisher": "Komatsu",
+      "status": "extracted"
+    }
+  ]
+}

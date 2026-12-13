@@ -1,0 +1,749 @@
+{
+  "metadata": {
+    "assembled": "2026-12-13",
+    "scope": "Пять новых расчётных точек по четырём протоколам МИС и одному заводскому полевому отчёту",
+    "quality": "Все л/ч ориентировочные; четыре используют явно принятую плотность 0,84 кг/л, одна — объём и время заводского хронометража. Независимый прямой замер объёмного расхода не заявлен."
+  },
+  "sources": [
+    {
+      "id": "FF-S001",
+      "title": "ЖТТ-2,4 Strige — протокол Алтайской МИС №01-30-18 (5130292)",
+      "url": "https://sistemamis.ru/protocols/2018/al3018.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "document_date": "2018-09-28",
+      "locator": "PDF стр.2: эксплуатационные показатели; стр.3: дата протокола",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn989342652view0"
+      ]
+    },
+    {
+      "id": "FF-S002",
+      "title": "КИС-9Б — протокол Алтайской МИС №01-05-18 (5020293)",
+      "url": "https://sistemamis.ru/protocols/2018/al0518.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "document_date": "2018-05-28",
+      "locator": "PDF стр.3: эксплуатационные показатели; стр.4: дата протокола",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn621493304view0"
+      ]
+    },
+    {
+      "id": "FF-S003",
+      "title": "КРН-2,1А — протокол Алтайской МИС №01-32-18 (5130332)",
+      "url": "https://sistemamis.ru/protocols/2018/al3218.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "document_date": "2018-10-09",
+      "locator": "PDF стр.2: таблица и эксплуатационные показатели; стр.3: дата протокола",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn621493304view2"
+      ]
+    },
+    {
+      "id": "FF-S004",
+      "title": "БЕЛАРУС 1523 — протокол Поволжской МИС №08-89-2018 (5011054)",
+      "url": "https://sistemamis.ru/protocols/2018/pv8918.pdf",
+      "publisher": "ФГБУ «Поволжская МИС»",
+      "document_date": "2018-12-10",
+      "locator": "PDF стр.2: ДВС и обороты; стр.3: номинальная мощность 113,7 кВт и удельный расход 234 г/(кВт·ч)",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn989342652view2"
+      ]
+    },
+    {
+      "id": "FF-S005",
+      "title": "На полях с Кировцем: К-730М Ст1 и КПМ-12 ПООО «Техмаш» — заводской полевой хронометраж",
+      "url": "https://kirovets-ptz.com/press/blog/na-polyakh-s-kirovtsem-kirovets-k-730m-st1-kpm-12-pooo-tekhmash/",
+      "publisher": "АО «Петербургский тракторный завод»",
+      "document_date": "2022-07-07",
+      "locator": "Раздел о производительности и расходе топлива: 30 га; 3 ч 43 мин сменного времени; 2 ч 33 мин основного времени; 126 л",
+      "accessed": "2026-12-13",
+      "source_kind": "manufacturer_field_report",
+      "web_refs": [
+        "turn628454471view3"
+      ]
+    },
+    {
+      "id": "FF-S006",
+      "title": "КСУ-1 (ШС-150+КВТ 9-18) — протокол Алтайской МИС №01-71-18 (5130422)",
+      "url": "https://sistemamis.ru/protocols/2018/al7118.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "document_date": "2018-12-17",
+      "locator": "PDF стр.2: в исходном тексте производительность 6,56 т/ч и удельный расход 2,10 кг/га — несовместимые единицы",
+      "accessed": "2026-12-13",
+      "source_kind": "test_report",
+      "web_refs": [
+        "turn989342652view1"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "FF-E001",
+      "type": "equipment",
+      "category": "косилка роторная навесная",
+      "brand": "КЛЕВЕР",
+      "model": "ЖТТ-2,4 Strige",
+      "variant": "Испытанный образец, Алтайская МИС 2018",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S001"
+      ],
+      "specs": {
+        "test_year": 2018,
+        "working_width_m": 2.35,
+        "design_width_m": 2.4,
+        "mass_kg": 470,
+        "compatible_tractor_class": "0,9–1,4",
+        "test_speed_km_h": 12.85,
+        "shift_productivity_ha_h": 2.34,
+        "shift_fuel_kg_ha": 3.25,
+        "tested_tractor_model": null,
+        "power_consumed_kw": null
+      },
+      "notes": "Конкретный трактор не назван. Не переносить идентификацию Беларус 82.1 из другого испытания Strige во Владимирской МИС.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 8,
+      "field_sources": {
+        "test_year": [
+          "FF-S001"
+        ],
+        "working_width_m": [
+          "FF-S001"
+        ],
+        "design_width_m": [
+          "FF-S001"
+        ],
+        "mass_kg": [
+          "FF-S001"
+        ],
+        "compatible_tractor_class": [
+          "FF-S001"
+        ],
+        "test_speed_km_h": [
+          "FF-S001"
+        ],
+        "shift_productivity_ha_h": [
+          "FF-S001"
+        ],
+        "shift_fuel_kg_ha": [
+          "FF-S001"
+        ]
+      },
+      "field_statuses": {
+        "test_year": "published",
+        "working_width_m": "published",
+        "design_width_m": "published",
+        "mass_kg": "published",
+        "compatible_tractor_class": "published",
+        "test_speed_km_h": "published",
+        "shift_productivity_ha_h": "published",
+        "shift_fuel_kg_ha": "published"
+      }
+    },
+    {
+      "id": "FF-E002",
+      "type": "equipment",
+      "category": "кормораздатчик измельчитель-смеситель",
+      "brand": "НОЭЗНО",
+      "model": "КИС-9Б",
+      "variant": "Испытанный образец, Алтайская МИС 2018",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S002"
+      ],
+      "specs": {
+        "test_year": 2018,
+        "body_volume_m3": 9,
+        "mass_kg": 3520,
+        "compatible_tractor_class": "1,4",
+        "recommended_carrier_power_kw_min": 55,
+        "pto_rpm": 540,
+        "test_speed_km_h": 2.02,
+        "shift_productivity_t_h": 11.96,
+        "shift_fuel_kg_t": 0.56,
+        "tested_tractor_model": null,
+        "power_consumed_kw": null
+      },
+      "notes": "Протокол перечисляет допустимые тракторы МТЗ 80/82 и 100/102, но не идентифицирует фактически испытанный трактор. Указанные 55 кВт — требование к тягачу, не потребляемая мощность смесителя. Порог 55 кВт в тексте относится к зарубежным тракторам; для отечественных перечислены допустимые модели.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 9,
+      "field_sources": {
+        "test_year": [
+          "FF-S002"
+        ],
+        "body_volume_m3": [
+          "FF-S002"
+        ],
+        "mass_kg": [
+          "FF-S002"
+        ],
+        "compatible_tractor_class": [
+          "FF-S002"
+        ],
+        "recommended_carrier_power_kw_min": [
+          "FF-S002"
+        ],
+        "pto_rpm": [
+          "FF-S002"
+        ],
+        "test_speed_km_h": [
+          "FF-S002"
+        ],
+        "shift_productivity_t_h": [
+          "FF-S002"
+        ],
+        "shift_fuel_kg_t": [
+          "FF-S002"
+        ]
+      },
+      "field_statuses": {
+        "test_year": "published",
+        "body_volume_m3": "published",
+        "mass_kg": "published",
+        "compatible_tractor_class": "published",
+        "recommended_carrier_power_kw_min": "published",
+        "pto_rpm": "published",
+        "test_speed_km_h": "published",
+        "shift_productivity_t_h": "published",
+        "shift_fuel_kg_t": "published"
+      }
+    },
+    {
+      "id": "FF-E003",
+      "type": "equipment",
+      "category": "косилка ротационная навесная",
+      "brand": "МКЗ-С",
+      "model": "КРН-2,1А",
+      "variant": "Испытанный образец, Алтайская МИС 2018",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S003"
+      ],
+      "specs": {
+        "test_year": 2018,
+        "mass_kg": 520,
+        "compatible_tractor_class": "0,9–1,4",
+        "test_speed_km_h": 9.64,
+        "shift_productivity_ha_h": 1.59,
+        "shift_fuel_kg_ha": 2.94,
+        "tested_tractor_model": null,
+        "power_consumed_kw": null
+      },
+      "notes": "Назван только тяговый класс трактора. Точную модель тягача и обороты ДВС не восстанавливать по сходству с другими испытаниями.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 6,
+      "field_sources": {
+        "test_year": [
+          "FF-S003"
+        ],
+        "mass_kg": [
+          "FF-S003"
+        ],
+        "compatible_tractor_class": [
+          "FF-S003"
+        ],
+        "test_speed_km_h": [
+          "FF-S003"
+        ],
+        "shift_productivity_ha_h": [
+          "FF-S003"
+        ],
+        "shift_fuel_kg_ha": [
+          "FF-S003"
+        ]
+      },
+      "field_statuses": {
+        "test_year": "published",
+        "mass_kg": "published",
+        "compatible_tractor_class": "published",
+        "test_speed_km_h": "published",
+        "shift_productivity_ha_h": "published",
+        "shift_fuel_kg_ha": "published"
+      }
+    },
+    {
+      "id": "FF-M001",
+      "type": "machine",
+      "category": "трактор; испытательная комплектация",
+      "brand": "БЕЛАРУС",
+      "model": "1523",
+      "variant": "Испытанный образец, Поволжская МИС 2018",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S004"
+      ],
+      "specs": {
+        "test_year": 2018,
+        "engine_model": "Д260.1",
+        "power_kw": 113.7,
+        "power_basis": "Мощность двигателя на валу при номинальной частоте, полученная в испытании",
+        "rated_rpm": 2100,
+        "specific_fuel_consumption_g_kwh": 234,
+        "specific_fuel_consumption_basis": "Номинальный режим ДВС при 113,7 кВт из протокола",
+        "gears_forward": 16,
+        "gears_reverse": 8,
+        "transmission_type": "Механическая, ступенчатая диапазонная, синхронизированная",
+        "pto_rpm": [
+          540,
+          1000
+        ],
+        "operating_weight_kg": 6270,
+        "displacement_l": null,
+        "torque_nm": null
+      },
+      "notes": "Эксплуатационная мощность по ТУ 109,0+5,2 кВт отделена от измеренных 113,7 кВт. Максимальные 110,7 кВт на ВОМ при 1826 об/мин — другой режим; не использовать для расчёта с удельным расходом номинального режима.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 12,
+      "field_sources": {
+        "test_year": [
+          "FF-S004"
+        ],
+        "engine_model": [
+          "FF-S004"
+        ],
+        "power_kw": [
+          "FF-S004"
+        ],
+        "power_basis": [
+          "FF-S004"
+        ],
+        "rated_rpm": [
+          "FF-S004"
+        ],
+        "specific_fuel_consumption_g_kwh": [
+          "FF-S004"
+        ],
+        "specific_fuel_consumption_basis": [
+          "FF-S004"
+        ],
+        "gears_forward": [
+          "FF-S004"
+        ],
+        "gears_reverse": [
+          "FF-S004"
+        ],
+        "transmission_type": [
+          "FF-S004"
+        ],
+        "pto_rpm": [
+          "FF-S004"
+        ],
+        "operating_weight_kg": [
+          "FF-S004"
+        ]
+      },
+      "field_statuses": {
+        "test_year": "published",
+        "engine_model": "published",
+        "power_kw": "measured",
+        "power_basis": "published",
+        "rated_rpm": "published",
+        "specific_fuel_consumption_g_kwh": "measured",
+        "specific_fuel_consumption_basis": "published",
+        "gears_forward": "published",
+        "gears_reverse": "published",
+        "transmission_type": "published",
+        "pto_rpm": "published",
+        "operating_weight_kg": "published"
+      }
+    },
+    {
+      "id": "FF-M002",
+      "type": "machine",
+      "category": "трактор; полевой отчёт",
+      "brand": "Кировец",
+      "model": "К-730М Ст1",
+      "variant": "Комплектация из полевого отчёта ПТЗ, опубликованного 07.07.2022",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S005"
+      ],
+      "specs": {
+        "engine_manufacturer": "Тутаевский моторный завод",
+        "power_hp_source": 300,
+        "power_hp_source_unit": "л.с. по публикации",
+        "engine_model": null,
+        "transmission_model": null
+      },
+      "notes": "Пензенская область; сдвоенные колёса и автовождение Trimble. Точная модель ДВС, дата полевого наблюдения и калибровка системы измерения топлива не опубликованы; дата документа — дата публикации.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 3,
+      "field_sources": {
+        "engine_manufacturer": [
+          "FF-S005"
+        ],
+        "power_hp_source": [
+          "FF-S005"
+        ],
+        "power_hp_source_unit": [
+          "FF-S005"
+        ]
+      },
+      "field_statuses": {
+        "engine_manufacturer": "published",
+        "power_hp_source": "published",
+        "power_hp_source_unit": "published"
+      }
+    },
+    {
+      "id": "FF-E004",
+      "type": "equipment",
+      "category": "культиватор предпосевной",
+      "brand": "Техмаш",
+      "model": "КПМ-12",
+      "variant": "Орудие в полевом отчёте ПТЗ о К-730М Ст1, публикация 07.07.2022",
+      "market": "РФ",
+      "source_ids": [
+        "FF-S005"
+      ],
+      "specs": {
+        "working_depth_cm_min": 5,
+        "working_depth_cm_max": 6,
+        "test_speed_km_h": 10.5,
+        "power_consumed_kw": null
+      },
+      "notes": "Трактор и орудие подтверждены одним полевым отчётом. Не переносить данную точку расхода на все исполнения КПМ-12 или другие условия почвы.",
+      "detail_level": "detailed_specs",
+      "known_spec_fields": 3,
+      "field_sources": {
+        "working_depth_cm_min": [
+          "FF-S005"
+        ],
+        "working_depth_cm_max": [
+          "FF-S005"
+        ],
+        "test_speed_km_h": [
+          "FF-S005"
+        ]
+      },
+      "field_statuses": {
+        "working_depth_cm_min": "published",
+        "working_depth_cm_max": "published",
+        "test_speed_km_h": "published"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "FF-O001",
+      "machine_id": null,
+      "equipment_id": "FF-E001",
+      "name": "Скашивание многолетних трав с укладкой в прокос",
+      "mode": "Испытание 2018; 12,85 км/ч; сменная производительность 2,34 га/ч",
+      "power_kw": null,
+      "power_basis": "Потребляемая мощность оборудования не опубликована",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 9.053571428571429,
+      "fuel_l_h_max": 9.053571428571429,
+      "fuel_l_h": 9.053571428571429,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчёт по исходным показателям испытания или заводского отчёта",
+      "fuel_scope": "Весь испытанный машинно-тракторный агрегат",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "shift_hour",
+      "fuel_time_basis": "Средний расход за час сменного времени",
+      "source_ids": [
+        "FF-S001"
+      ],
+      "raw_inputs": {
+        "fuel_mass_per_area": {
+          "value": 3.25,
+          "unit": "kg/ha",
+          "time_basis": "shift_time",
+          "source_id": "FF-S001"
+        },
+        "area_productivity": {
+          "value": 2.34,
+          "unit": "ha/h",
+          "time_basis": "shift_time",
+          "source_id": "FF-S001"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "origin": "Явно принятое допущение; плотность в документе не измерена и не опубликована",
+          "source": "assumed_not_in_document"
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=fuel_mass_kg_h/diesel_density_kg_l",
+        "fuel_mass_kg_h": 7.6049999999999995,
+        "density_kg_l": 0.84,
+        "unrounded_fuel_l_h": 9.053571428571429,
+        "display_fuel_l_h": 9.05
+      },
+      "fuel_quality_warning": "Ориентировочно — расчёт по данным испытания/заводского отчёта",
+      "fuel_is_approximate": true,
+      "notes": "Одна расчётная точка; min=max не означает подтверждённый диапазон нормы. 3,25 кг/га × 2,34 га/сменный ч = 7,605 кг/ч; при принятой плотности 0,84 кг/л — 9,05 л/ч. Трактор не установлен; это не расход косилки отдельно и не мгновенный расход при резании."
+    },
+    {
+      "id": "FF-O002",
+      "machine_id": null,
+      "equipment_id": "FF-E002",
+      "name": "Приготовление и раздача кормосмеси",
+      "mode": "Испытание 2018; 2,02 км/ч; заданная норма раздачи 20 кг/пог. м; сменная производительность 11,96 т/ч",
+      "power_kw": null,
+      "power_basis": "Потребляемая мощность оборудования не опубликована",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 7.973333333333335,
+      "fuel_l_h_max": 7.973333333333335,
+      "fuel_l_h": 7.973333333333335,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчёт по исходным показателям испытания или заводского отчёта",
+      "fuel_scope": "Весь испытанный машинно-тракторный агрегат",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "shift_hour",
+      "fuel_time_basis": "Средний расход за час сменного времени",
+      "source_ids": [
+        "FF-S002"
+      ],
+      "raw_inputs": {
+        "fuel_mass_per_product": {
+          "value": 0.56,
+          "unit": "kg/t",
+          "time_basis": "shift_time",
+          "source_id": "FF-S002"
+        },
+        "mass_productivity": {
+          "value": 11.96,
+          "unit": "t/h",
+          "time_basis": "shift_time",
+          "source_id": "FF-S002"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "origin": "Явно принятое допущение; плотность в документе не измерена и не опубликована",
+          "source": "assumed_not_in_document"
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=fuel_mass_kg_h/diesel_density_kg_l",
+        "fuel_mass_kg_h": 6.697600000000001,
+        "density_kg_l": 0.84,
+        "unrounded_fuel_l_h": 7.973333333333335,
+        "display_fuel_l_h": 7.97
+      },
+      "fuel_quality_warning": "Ориентировочно — расчёт по данным испытания/заводского отчёта",
+      "fuel_is_approximate": true,
+      "notes": "Одна расчётная точка; min=max не означает подтверждённый диапазон нормы. 0,56 кг/т × 11,96 т/сменный ч = 6,6976 кг/ч; при принятой плотности 0,84 кг/л — 7,97 л/ч. По краткому протоколу нельзя выделить расход каждого этапа смешивания, движения и раздачи. Трактор не установлен."
+    },
+    {
+      "id": "FF-O003",
+      "machine_id": null,
+      "equipment_id": "FF-E003",
+      "name": "Скашивание многолетних трав с укладкой в прокос",
+      "mode": "Испытание 2018; 9,64 км/ч; сменная производительность 1,59 га/ч",
+      "power_kw": null,
+      "power_basis": "Потребляемая мощность оборудования не опубликована",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 5.565,
+      "fuel_l_h_max": 5.565,
+      "fuel_l_h": 5.565,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчёт по исходным показателям испытания или заводского отчёта",
+      "fuel_scope": "Весь испытанный машинно-тракторный агрегат",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "shift_hour",
+      "fuel_time_basis": "Средний расход за час сменного времени",
+      "source_ids": [
+        "FF-S003"
+      ],
+      "raw_inputs": {
+        "fuel_mass_per_area": {
+          "value": 2.94,
+          "unit": "kg/ha",
+          "time_basis": "shift_time",
+          "source_id": "FF-S003"
+        },
+        "area_productivity": {
+          "value": 1.59,
+          "unit": "ha/h",
+          "time_basis": "shift_time",
+          "source_id": "FF-S003"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "origin": "Явно принятое допущение; плотность в документе не измерена и не опубликована",
+          "source": "assumed_not_in_document"
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=fuel_mass_kg_h/diesel_density_kg_l",
+        "fuel_mass_kg_h": 4.6746,
+        "density_kg_l": 0.84,
+        "unrounded_fuel_l_h": 5.565,
+        "display_fuel_l_h": 5.57
+      },
+      "fuel_quality_warning": "Ориентировочно — расчёт по данным испытания/заводского отчёта",
+      "fuel_is_approximate": true,
+      "notes": "Одна расчётная точка; min=max не означает подтверждённый диапазон нормы. 2,94 кг/га × 1,59 га/сменный ч = 4,6746 кг/ч; при принятой плотности 0,84 кг/л — 5,57 л/ч. Трактор не установлен. Производительность основного времени 2,02 га/ч не подставлялась вместо сменной."
+    },
+    {
+      "id": "FF-O004",
+      "machine_id": "FF-M001",
+      "equipment_id": null,
+      "name": "Номинальный режим ДВС в испытании",
+      "mode": "Стендовая точка: 113,7 кВт на валу ДВС; 2100 об/мин; 234 г/(кВт·ч)",
+      "power_kw": 113.7,
+      "power_basis": "Мощность на валу двигателя из протокола; номинальный режим",
+      "engine_rpm": 2100,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 31.673571428571428,
+      "fuel_l_h_max": 31.673571428571428,
+      "fuel_l_h": 31.673571428571428,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчёт по исходным показателям испытания или заводского отчёта",
+      "fuel_scope": "Двигатель испытанного трактора; стендовая точка",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "nominal_engine_test_hour",
+      "fuel_time_basis": "Час номинального режима ДВС в испытании",
+      "source_ids": [
+        "FF-S004"
+      ],
+      "raw_inputs": {
+        "shaft_power": {
+          "value": 113.7,
+          "unit": "kW",
+          "basis": "engine_shaft_nominal_test",
+          "source_id": "FF-S004"
+        },
+        "specific_fuel_consumption": {
+          "value": 234,
+          "unit": "g/kWh",
+          "basis": "same_nominal_engine_test",
+          "source_id": "FF-S004"
+        }
+      },
+      "assumptions": {
+        "diesel_density_kg_l": {
+          "value": 0.84,
+          "origin": "Явно принятое допущение; плотность в документе не измерена и не опубликована",
+          "source": "assumed_not_in_document"
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=fuel_mass_kg_h/diesel_density_kg_l",
+        "fuel_mass_kg_h": 26.6058,
+        "density_kg_l": 0.84,
+        "unrounded_fuel_l_h": 31.673571428571428,
+        "display_fuel_l_h": 31.67
+      },
+      "fuel_quality_warning": "Ориентировочно — расчёт по данным испытания/заводского отчёта",
+      "fuel_is_approximate": true,
+      "notes": "Одна расчётная точка; min=max не означает подтверждённый диапазон нормы. 113,7 × 234 / 1000 = 26,6058 кг/ч; при принятой плотности 0,84 кг/л — 31,67 л/ч. Это номинальная стендовая точка двигателя, а не расход на конкретное навесное оборудование и не средний расход трактора в эксплуатации."
+    },
+    {
+      "id": "FF-O005",
+      "machine_id": "FF-M002",
+      "equipment_id": "FF-E004",
+      "name": "Предпосевная культивация",
+      "mode": "Пензенская область; глубина 5–6 см; скорость 10,5 км/ч; 30 га за 3 ч 43 мин сменного времени",
+      "power_kw": null,
+      "power_basis": "Потребляемая мощность оборудования не опубликована",
+      "engine_rpm": null,
+      "equipment_rpm": null,
+      "fuel_l_h_min": 33.90134529147982,
+      "fuel_l_h_max": 33.90134529147982,
+      "fuel_l_h": 33.90134529147982,
+      "fuel_status": "calculated",
+      "fuel_basis": "Расчёт по исходным показателям испытания или заводского отчёта",
+      "fuel_scope": "Весь испытанный машинно-тракторный агрегат",
+      "measurement_type": "single_test_derived_point",
+      "time_basis": "shift_hour",
+      "fuel_time_basis": "Средний расход за час сменного времени",
+      "source_ids": [
+        "FF-S005"
+      ],
+      "raw_inputs": {
+        "fuel_volume": {
+          "value": 126,
+          "unit": "l",
+          "source_id": "FF-S005"
+        },
+        "shift_observation_duration": {
+          "value": 223,
+          "unit": "min",
+          "source_id": "FF-S005"
+        },
+        "main_work_duration": {
+          "value": 153,
+          "unit": "min",
+          "source_id": "FF-S005"
+        },
+        "processed_area": {
+          "value": 30,
+          "unit": "ha",
+          "source_id": "FF-S005"
+        }
+      },
+      "assumptions": {
+        "fuel_time_scope": {
+          "origin": "Объём топлива и длительность взяты из одного блока хронометража. Раздельный расход на рабочем ходе, разворотах и ожидании не опубликован."
+        }
+      },
+      "calculation": {
+        "formula": "fuel_l_h=fuel_volume_l/observation_hours",
+        "fuel_volume_l": 126,
+        "observation_hours": 3.716666666666667,
+        "unrounded_fuel_l_h": 33.90134529147982,
+        "display_fuel_l_h": 33.9
+      },
+      "fuel_quality_warning": "Ориентировочно — расчёт по данным испытания/заводского отчёта",
+      "fuel_is_approximate": true,
+      "notes": "Одна расчётная точка; min=max не означает подтверждённый диапазон нормы. 126 л / (3 + 43/60) ч = 33,90 л/ч сменного времени. Соответствие общего объёма топлива указанному периоду принимается по одному блоку заводского хронометража; раздельные журналы счётчика не опубликованы. Деление на 2 ч 33 мин основного времени дало бы 49,41 л/ч, но это другой показатель, не расход исключительно во время культивации."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "FF-R001",
+      "from_id": "FF-M002",
+      "to_id": "FF-E004",
+      "type": "tested_with",
+      "source_ids": [
+        "FF-S005"
+      ],
+      "notes": "Работа К-730М Ст1 с КПМ-12 описана в одном заводском отчёте."
+    }
+  ],
+  "crawl_targets": [
+    {
+      "url": "https://sistemamis.ru/protocols/",
+      "publisher": "ФГБУ «ГИЦ»",
+      "status": "discovered",
+      "notes": "Годовые реестры и архив 1999–2025; обходить ссылки на конкретные PDF и сохранять статус каждого документа."
+    },
+    {
+      "url": "https://sistemamis.ru/protocols/2018/al7118.pdf",
+      "publisher": "ФГБУ «Алтайская МИС»",
+      "status": "held_unit_conflict",
+      "notes": "У КСУ-1 указаны 6,56 т/ч сменного времени и 2,10 кг/га. Расчёт л/ч заблокирован до уточнения единицы производительности. 8,85 га/ч относится к основному времени и не заменяет сменную производительность."
+    }
+  ],
+  "issues": [
+    {
+      "id": "FF-ISSUE001",
+      "entity_id": null,
+      "type": "fuel_conversion_held",
+      "description": "КСУ-1, протокол №01-71-18: несовместимые единицы 6,56 т/ч и 2,10 кг/га. Расчёт не выполнен.",
+      "source_ids": [
+        "FF-S006"
+      ]
+    }
+  ]
+}
